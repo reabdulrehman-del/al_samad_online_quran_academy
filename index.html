@@ -183,6 +183,7 @@
                 <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
                     <a href="#home" data-i18n="navHome" class="hover:text-emeraldDeep transition-colors">Home</a>
                     <a href="#courses" data-i18n="navCourses" class="hover:text-emeraldDeep transition-colors">Courses</a>
+                    <a href="#teachers" class="hover:text-emeraldDeep transition-colors">Our Teachers</a>
                     <a href="#why-us" data-i18n="navWhyUs" class="hover:text-emeraldDeep transition-colors">Why Choose Us</a>
                     <a href="#demo-booking" data-i18n="navFreeDemo" class="hover:text-emeraldDeep transition-colors">Free Demo</a>
                     <a href="#faq" data-i18n="navFaq" class="hover:text-emeraldDeep transition-colors">FAQ</a>
@@ -205,6 +206,7 @@
         <div id="mobileMenu" class="hidden lg:hidden bg-ivoryWarm border-t border-antiqueGold/20 px-4 pt-3 pb-5 space-y-2 shadow-lg">
             <a href="#home" onclick="toggleMobileMenu()" data-i18n="navHome" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Home</a>
             <a href="#courses" onclick="toggleMobileMenu()" data-i18n="navCourses" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Courses</a>
+            <a href="#teachers" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Our Teachers</a>
             <a href="#why-us" onclick="toggleMobileMenu()" data-i18n="navWhyUs" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Why Choose Us</a>
             <a href="#demo-booking" onclick="toggleMobileMenu()" data-i18n="navFreeDemo" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Free Demo</a>
             <a href="#faq" onclick="toggleMobileMenu()" data-i18n="navFaq" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">FAQ</a>
@@ -352,6 +354,11 @@
             </div>
         </div>
     </section>
+
+    <!-- PUBLIC TEACHERS SECTION -->
+    <section id="teachers" class="py-20 sm:py-24 bg-white border-y border-antiqueGold/25 relative"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center max-w-3xl mx-auto mb-12 space-y-4"><span class="inline-block px-4 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep border border-emeraldDeep/20 text-xs font-bold uppercase tracking-widest">Our Faculty</span><h2 class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightTeal">Meet Our Qualified Teachers</h2><div class="w-24 h-1 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mx-auto rounded-full"></div><p class="text-slate-600 text-base sm:text-lg">Learn with dedicated Quran teachers who guide every student with care and expertise.</p></div><div id="asa-public-team" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><p class="col-span-full text-center text-slate-500">Teacher profiles will appear here.</p></div></div></section>
+    <!-- ONLINE CLASS & VIDEO LINKS SECTION -->
+    <section id="online-classes" class="py-16 sm:py-20 bg-ivoryWarm islamic-pattern-light"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="text-center max-w-3xl mx-auto mb-10 space-y-3"><span class="inline-block px-4 py-1 rounded-full bg-antiqueGold/15 text-antiqueGoldDark border border-antiqueGold/30 text-xs font-bold uppercase tracking-widest">Learn Online</span><h2 class="heading-font text-3xl sm:text-4xl font-bold text-midnightTeal">Online Classes & Videos</h2><p class="text-slate-600">Access academy class rooms and learning videos.</p></div><div id="asa-public-links" class="flex flex-wrap justify-center gap-4"><p class="text-slate-500">Class and video links will appear here.</p></div></div></section>
 
     <!-- 4. KEY FEATURES & WHY CHOOSE US SECTION -->
     <section id="why-us" class="py-20 sm:py-24 bg-white border-y border-antiqueGold/25 relative">
@@ -2325,5 +2332,94 @@
             if (e.target === demoModal) closeDemoModal();
         });
     </script>
+
+<!-- SUPABASE + ADMIN MANAGEMENT (added without changing the original academy design) -->
+<style>
+#asa-admin-link{display:inline-flex;align-items:center;gap:.4rem;font-size:11px;color:#9ca3af;text-decoration:none;opacity:.72}
+#asa-admin-link:hover{opacity:1;color:#D4AF37}
+#asa-admin-shell{position:fixed;inset:0;z-index:10000;background:rgba(2,20,16,.78);backdrop-filter:blur(7px);display:none;overflow:auto;padding:18px}
+#asa-admin-shell.asa-open{display:block}
+.asa-panel{max-width:1120px;margin:24px auto;background:#fffdf8;border:1px solid #D4AF37;border-radius:22px;box-shadow:0 25px 80px #0005;overflow:hidden;color:#173b32}
+.asa-top{background:#064E3B;color:white;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.asa-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid #eadfc7;background:#faf8f3}
+.asa-tabs button,.asa-btn{border:1px solid #d4af37;border-radius:9px;padding:9px 13px;background:#fff;color:#064E3B;font-weight:700;cursor:pointer}
+.asa-tabs button.active,.asa-btn.primary{background:#064E3B;color:#fff}
+.asa-content{padding:20px}
+.asa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.asa-field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px;font-size:13px;font-weight:700}
+.asa-field input,.asa-field textarea,.asa-field select{width:100%;border:1px solid #d8d4c8;border-radius:9px;padding:10px;background:white;color:#173b32;font-weight:400}
+.asa-field textarea{min-height:85px;resize:vertical}
+.asa-list{display:grid;gap:9px;margin-top:16px}
+.asa-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border:1px solid #e8dfcf;border-radius:12px;background:white;flex-wrap:wrap}
+.asa-muted{color:#64748b;font-size:13px}.asa-status{padding:10px 12px;border-radius:9px;background:#eff6f2;color:#14532d;margin:10px 0;font-size:13px}
+.asa-danger{border-color:#efb3b3;color:#991b1b}.asa-hidden{display:none!important}
+@media(max-width:600px){#asa-admin-shell{padding:7px}.asa-panel{margin:7px auto}.asa-content{padding:13px}.asa-top{padding:14px}}
+</style>
+<div id="asa-admin-shell" aria-hidden="true">
+ <div class="asa-panel">
+  <div class="asa-top"><div><div style="font-family:Georgia,serif;font-size:21px;font-weight:bold">Al Samad Academy</div><div style="font-size:12px;opacity:.8">Secure Website Administration</div></div><button class="asa-btn" id="asa-close" type="button">Close ✕</button></div>
+  <section id="asa-login-view" class="asa-content" style="max-width:460px;margin:auto">
+   <h2 style="font-size:24px;font-weight:800;margin-bottom:5px">Admin Login</h2><p class="asa-muted">Sign in with your authorised academy administrator account.</p>
+   <form id="asa-login-form" style="margin-top:18px"><label class="asa-field">Email<input id="asa-email" type="email" autocomplete="username" required value="reabdulrehman@gmail.com"></label><label class="asa-field">Password<input id="asa-password" type="password" autocomplete="current-password" required></label><button class="asa-btn primary" style="width:100%" type="submit">Sign In</button></form><div id="asa-login-message" class="asa-status asa-hidden" role="status"></div>
+  </section>
+  <section id="asa-dashboard-view" class="asa-hidden">
+   <div class="asa-tabs" id="asa-tabs"><button data-tab="courses" class="active">Courses</button><button data-tab="team">Teachers / Team</button><button data-tab="links">Class & Video Links</button><button data-tab="content">Website Content</button><button data-tab="requests">Enquiries</button></div>
+   <div class="asa-content"><div id="asa-admin-status" class="asa-status">Connected. Changes saved here are stored in Supabase.</div><div id="asa-tab-body"></div></div>
+  </section>
+ </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+ 'use strict';
+ const SUPABASE_URL='https://nrmicnvxeypdpkppkisb.supabase.co';
+ const SUPABASE_PUBLISHABLE_KEY='sb_publishable_UfsxUA_PAUvlLnW_xTXkFw_nVvLJzrL';
+ let sb=null, currentTab='courses', sessionUser=null;
+ const $=id=>document.getElementById(id);
+ const shell=$('asa-admin-shell');
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function status(msg,error=false){const el=$('asa-admin-status');if(el){el.textContent=msg;el.style.background=error?'#fff1f2':'#eff6f2';el.style.color=error?'#9f1239':'#14532d';}}
+ async function loadPublicManagedData(){
+   try{if(!window.supabase)return;const pub=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+     const [cr,tr,lr]=await Promise.all([pub.from('courses').select('id,title,description,image_url').eq('active',true).order('id'),pub.from('team_members').select('id,name,designation,image_url,qualification,experience,subjects,bio,active').eq('active',true).order('id'),pub.from('class_links').select('id,platform,title,meeting_url').eq('active',true).order('id')]);
+     if(cr.error)console.warn('Courses:',cr.error.message);if(tr.error)console.warn('Teachers:',tr.error.message);if(lr.error)console.warn('Links:',lr.error.message);
+     const courses=cr.data||[],team=tr.data||[],links=lr.data||[];const cg=document.getElementById('coursesGrid');
+     if(cg&&courses.length)courses.forEach(c=>{const el=document.createElement('article');el.className='bg-white rounded-3xl p-7 border border-antiqueGold/30 shadow-sm';el.innerHTML=`${c.image_url?`<img src="${esc(c.image_url)}" alt="${esc(c.title)}" loading="lazy" class="w-full h-40 object-cover rounded-2xl mb-4">`:''}<h3 class="heading-font text-xl font-bold text-midnightTeal mb-3">${esc(c.title)}</h3><p class="text-slate-600">${esc(c.description||'Explore this Quran learning programme.')}</p>`;cg.appendChild(el);});
+     const tg=document.getElementById('asa-public-team');if(tg){tg.innerHTML='';if(!team.length)tg.innerHTML='<p class="col-span-full text-center text-slate-500">Our teacher profiles will be published soon.</p>';team.forEach(t=>{const el=document.createElement('article');el.className='bg-ivoryWarm rounded-3xl p-6 sm:p-7 text-center border border-antiqueGold/30 shadow-sm';const photo=t.image_url?`<img src="${esc(t.image_url)}" alt="${esc(t.name)}" loading="lazy" class="w-32 h-32 rounded-full object-cover mx-auto mb-5 border-4 border-white shadow">`:'<div class="w-32 h-32 rounded-full mx-auto mb-5 bg-emeraldDeep text-antiqueGold flex items-center justify-center text-4xl"><i class="fa-solid fa-user-graduate"></i></div>';el.innerHTML=`${photo}<h3 class="heading-font text-xl font-bold text-midnightTeal">${esc(t.name)}</h3><p class="text-sm font-semibold text-antiqueGoldDark mt-1">${esc(t.designation||'Quran Teacher')}</p><div class="text-left mt-5 space-y-3 text-sm"><p><strong class="text-midnightTeal">Qualifications:</strong> <span class="text-slate-600">${esc(t.qualification||'Details available on request')}</span></p><p><strong class="text-midnightTeal">Experience:</strong> <span class="text-slate-600">${esc(t.experience||'Dedicated Quran teaching')}</span></p><p><strong class="text-midnightTeal">Subjects:</strong> <span class="text-slate-600">${esc(t.subjects||'Quran Studies')}</span></p>${t.bio?`<p class="text-slate-600 leading-relaxed pt-2 border-t border-antiqueGold/20">${esc(t.bio)}</p>`:''}</div>`;tg.appendChild(el);});}
+     const lg=document.getElementById('asa-public-links');if(lg){lg.innerHTML='';if(!links.length)lg.innerHTML='<p class="text-slate-500">New class and video links will be added here.</p>';links.forEach(l=>{const a=document.createElement('a');a.href=l.meeting_url;a.target='_blank';a.rel='noopener noreferrer';a.className='inline-flex items-center gap-3 rounded-xl bg-emeraldDeep text-white px-5 py-3 font-semibold border border-antiqueGold/60 hover:bg-midnightTeal';a.textContent=`${l.platform}: ${l.title}`;lg.appendChild(a);});}
+   }catch(err){console.warn('Academy public content sync:',err.message||err);}
+ }
+ function openAdmin(){shell.classList.add('asa-open');shell.setAttribute('aria-hidden','false');if(!sb){if(!window.supabase){$('asa-login-message').textContent='Could not load Supabase library. Check your internet connection.';$('asa-login-message').classList.remove('asa-hidden');return;}sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);}sb.auth.getSession().then(({data})=>{if(data.session) verifyAdmin();});}
+ function closeAdmin(){shell.classList.remove('asa-open');shell.setAttribute('aria-hidden','true');}
+ $('asa-close').addEventListener('click',closeAdmin);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAdmin();});
+ // A discreet footer entry keeps the public-facing design intact.
+ document.addEventListener('DOMContentLoaded',()=>{
+   const footer=document.querySelector('footer');
+   if(footer){const wrap=document.createElement('div');wrap.style.cssText='text-align:center;padding:8px 12px 14px';wrap.innerHTML='<a href="#admin" id="asa-admin-link">Admin Access</a>';footer.appendChild(wrap);}
+   loadPublicManagedData();
+   if(location.hash==='#admin')openAdmin();
+ });
+ window.addEventListener('hashchange',()=>{if(location.hash==='#admin')openAdmin();});
+ document.addEventListener('click',e=>{if(e.target.closest('#asa-admin-link')){e.preventDefault();history.replaceState(null,'',location.pathname+location.search+'#admin');openAdmin();}});
+ $('asa-login-form').addEventListener('submit',async e=>{e.preventDefault();const msg=$('asa-login-message');msg.classList.remove('asa-hidden');msg.textContent='Signing in…';try{const {error}=await sb.auth.signInWithPassword({email:$('asa-email').value.trim(),password:$('asa-password').value});if(error)throw error;await verifyAdmin();}catch(err){msg.textContent=err.message||'Login failed';}});
+ async function verifyAdmin(){const {data:{user},error:authErr}=await sb.auth.getUser();if(authErr||!user){$('asa-login-message').textContent='Please sign in again.';$('asa-login-message').classList.remove('asa-hidden');return;}const {data,error}=await sb.from('admin_users').select('user_id').eq('user_id',user.id).maybeSingle();if(error||!data){await sb.auth.signOut();$('asa-login-message').textContent='This account is not authorised as an academy admin. Check the admin_users table and email.';$('asa-login-message').classList.remove('asa-hidden');return;}sessionUser=user;$('asa-login-view').classList.add('asa-hidden');$('asa-dashboard-view').classList.remove('asa-hidden');$('asa-login-message').classList.add('asa-hidden');$('asa-top');const top=document.querySelector('.asa-top');if(top&&!top.querySelector('#asa-logout')){const b=document.createElement('button');b.id='asa-logout';b.className='asa-btn';b.textContent='Log Out';b.onclick=async()=>{await sb.auth.signOut();sessionUser=null;$('asa-dashboard-view').classList.add('asa-hidden');$('asa-login-view').classList.remove('asa-hidden');$('asa-password').value='';};top.appendChild(b);}await renderTab(currentTab);}
+ $('asa-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;currentTab=b.dataset.tab;$('asa-tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));renderTab(currentTab);});
+ async function rows(table,order='id'){const {data,error}=await sb.from(table).select('*').order(order,{ascending:false});if(error)throw error;return data||[];}
+ function formField(label,name,type='text',placeholder='',required=false){return `<label class="asa-field">${label}<input name="${name}" type="${type}" placeholder="${esc(placeholder)}" ${required?'required':''}></label>`;}
+ function itemList(items,table,titleFn){return `<div class="asa-list">${items.length?items.map(x=>`<div class="asa-item"><div><strong>${esc(titleFn(x))}</strong><div class="asa-muted">${esc(x.description||x.designation||x.platform||x.section||x.meeting_url||'')}</div></div><button class="asa-btn asa-danger" data-delete="${esc(table)}" data-id="${esc(x.id??x.section)}">Delete</button></div>`).join(''):'<p class="asa-muted">No records added yet.</p>'}</div>`;}
+ async function renderTab(tab){const body=$('asa-tab-body');body.innerHTML='<p class="asa-muted">Loading…</p>';try{
+  if(tab==='courses'){const a=await rows('courses');body.innerHTML=`<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Manage Courses</h3><form id="asa-add-course" class="asa-grid">${formField('Course title','title','text','e.g. Noorani Qaida',true)}<label class="asa-field">Description<textarea name="description"></textarea></label>${formField('Image URL (optional)','image_url','url','Upload an image below or paste URL')}<label class="asa-field">Course status<select name="active"><option value="true">Visible on website</option><option value="false">Hidden</option></select></label><div style="align-self:end"><button class="asa-btn primary">Add Course</button></div></form><div class="asa-field" style="max-width:420px;margin-top:12px">Upload course image<input id="asa-course-file" type="file" accept="image/*"></div>${itemList(a,'courses',x=>x.title)}`;}
+  if(tab==='team'){const a=await rows('team_members');body.innerHTML=`<h3 style="font-size:20px;font-weight:800;margin-bottom:8px">Manage Teachers / Team</h3><p class="asa-muted" style="margin-bottom:14px">Active profiles are displayed in the public Teachers section.</p><form id="asa-add-team" class="asa-grid">${formField('Full name','name','text','Teacher full name',true)}${formField('Designation','designation','text','Quran Teacher',true)}${formField('Educational qualifications','qualification','text','Hifz-e-Quran, Shahadat-ul-Alamia')}${formField('Teaching experience','experience','text','5 years of online teaching')}${formField('Subjects / courses','subjects','text','Tajweed, Nazra, Hifz')}${formField('Image URL (optional)','image_url','url','Upload a photo below or paste URL')}<label class="asa-field">Professional introduction<textarea name="bio" placeholder="Short teacher introduction"></textarea></label><label class="asa-field">Visibility<select name="active"><option value="true">Show on website</option><option value="false">Keep hidden</option></select></label><div style="align-self:end"><button class="asa-btn primary">Add Teacher Profile</button></div></form><div class="asa-field" style="max-width:420px;margin-top:12px">Upload teacher photo (max 5 MB)<input id="asa-team-file" type="file" accept="image/*"></div>${itemList(a,'team_members',x=>x.name)}`;}
+  if(tab==='links'){const a=await rows('class_links');body.innerHTML=`<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Manage Online Classes & Videos</h3><form id="asa-add-link" class="asa-grid"><label class="asa-field">Platform<select name="platform"><option>Zoom</option><option>Microsoft Teams</option><option>Google Meet</option><option>YouTube</option></select></label>${formField('Link title','title','text','e.g. Tajweed Class',true)}${formField('Meeting / Video URL','meeting_url','url','https://…',true)}<label class="asa-field">Visibility<select name="active"><option value="true">Show on website</option><option value="false">Hide</option></select></label><div style="align-self:end"><button class="asa-btn primary">Add Link</button></div></form>${itemList(a,'class_links',x=>x.title)}`;}
+  if(tab==='content'){const a=await rows('site_content','section');body.innerHTML=`<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Manage Website Content</h3><p class="asa-muted" style="margin-bottom:12px">Save editable content as JSON by section. This stores your changes; connecting each existing page section to these fields is part of the next integration pass.</p><form id="asa-add-content" class="asa-grid">${formField('Section key','section','text','e.g. homepage',true)}<label class="asa-field">Content JSON<textarea name="content" required placeholder='{"heading":"Welcome","text":"..."}'></textarea></label><div style="align-self:end"><button class="asa-btn primary">Save Content</button></div></form>${itemList(a,'site_content',x=>x.section)}`;}
+  if(tab==='requests'){const a=await rows('contact_requests','created_at');body.innerHTML=`<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Student Enquiries</h3>${a.length?a.map(x=>`<div class="asa-item"><div><strong>${esc(x.name)}</strong><div class="asa-muted">${esc(x.email)} · ${esc(x.phone)}</div><div>${esc(x.message)}</div><div class="asa-muted">${esc(x.created_at)}</div></div></div>`).join(''):'<p class="asa-muted">No enquiries received yet.</p>'}`;}
+  bindForm(tab);body.querySelectorAll('[data-delete]').forEach(b=>b.addEventListener('click',async()=>{if(!confirm('Delete this record?'))return;const table=b.dataset.delete,id=b.dataset.id;const key=table==='site_content'?'section':'id';const {error}=await sb.from(table).delete().eq(key,key==='id'?Number(id):id);if(error)status(error.message,true);else{status('Record deleted.');renderTab(tab);}}));
+ }catch(err){body.innerHTML=`<div class="asa-status" style="background:#fff1f2;color:#9f1239">${esc(err.message||'Could not load records')}</div>`;}}
+ function bindForm(tab){const formId={courses:'asa-add-course',team:'asa-add-team',links:'asa-add-link',content:'asa-add-content'}[tab];if(!formId)return;const form=$(formId);form.addEventListener('submit',async e=>{e.preventDefault();const fd=new FormData(form);let payload=Object.fromEntries(fd.entries());try{if(tab==='courses'||tab==='team'||tab==='links')payload.active=payload.active==='true';if(tab==='content'){payload.content=JSON.parse(payload.content);}const table={courses:'courses',team:'team_members',links:'class_links',content:'site_content'}[tab];const {error}=await sb.from(table).insert(payload);if(error)throw error;status('Saved successfully.');renderTab(tab);}catch(err){status(err.message||'Save failed. Check the entered data.',true);}});
+  if(tab==='courses'||tab==='team'){const input=$(tab==='courses'?'asa-course-file':'asa-team-file');input.addEventListener('change',async()=>{const file=input.files[0];if(!file)return;if(file.size>5*1024*1024){status('Please choose an image smaller than 5 MB.',true);return;}const safe=file.name.replace(/[^a-zA-Z0-9._-]/g,'-');const path=`${tab}/${Date.now()}-${safe}`;const {error}=await sb.storage.from('academy-media').upload(path,file,{upsert:false});if(error){status(error.message,true);return;}const {data}=sb.storage.from('academy-media').getPublicUrl(path);const urlInput=form.querySelector('input[name="image_url"]');urlInput.value=data.publicUrl;status('Image uploaded. Submit the form to save its record.');});}}
+ })();
+</script>
+
 </body>
 </html>
