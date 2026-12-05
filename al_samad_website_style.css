@@ -1,0 +1,75 @@
+/* Royal Sapphire Navy & Champagne Gold Theme - Al Samad Online Quran Academy */
+:root {
+    --primary-navy: #0F172A;
+    --secondary-slate: #1E293B;
+    --accent-gold: #C59B27;
+    --accent-gold-light: #E2B94B;
+    --bg-pearl: #F8FAFC;
+    --card-white: #FFFFFF;
+}
+
+html[lang="en"], html[lang="fr"], html[lang="es"], html[lang="de"] {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+html[lang="en"] .heading-font,
+html[lang="fr"] .heading-font,
+html[lang="es"] .heading-font,
+html[lang="de"] .heading-font {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.01em;
+}
+html[lang="en"] .brand-font,
+html[lang="fr"] .brand-font,
+html[lang="es"] .brand-font,
+html[lang="de"] .brand-font {
+    font-family: 'Cinzel', serif;
+}
+
+/* Urdu RTL Typography */
+html[lang="ur"] {
+    font-family: 'Noto Nastaliq Urdu', serif;
+}
+html[lang="ur"] body, html[lang="ur"] p, html[lang="ur"] span, html[lang="ur"] button, html[lang="ur"] a, html[lang="ur"] input, html[lang="ur"] select, html[lang="ur"] label {
+    font-family: 'Noto Nastaliq Urdu', serif !important;
+    line-height: 2.2 !important;
+}
+html[lang="ur"] .heading-font, html[lang="ur"] .brand-font {
+    font-family: 'Noto Nastaliq Urdu', serif !important;
+    line-height: 2.0 !important;
+}
+
+/* Arabic RTL Typography */
+html[lang="ar"] {
+    font-family: 'Amiri', serif;
+}
+html[lang="ar"] body, html[lang="ar"] p, html[lang="ar"] span, html[lang="ar"] button, html[lang="ar"] a, html[lang="ar"] input, html[lang="ar"] select, html[lang="ar"] label {
+    font-family: 'Amiri', serif !important;
+    line-height: 1.85 !important;
+}
+html[lang="ar"] .heading-font, html[lang="ar"] .brand-font {
+    font-family: 'Amiri', serif !important;
+    line-height: 1.65 !important;
+}
+
+/* Subtle Geometric Pattern */
+.islamic-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C59B27' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-pattern-light {
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230F172A' stroke-width='0.75' stroke-opacity='0.05'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.course-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.course-card:hover {
+    transform: translateY(-5px);
+    border-color: #C59B27;
+    box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.12), 0 0 18px rgba(197, 155, 39, 0.15);
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #F8FAFC; }
+::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #C59B27; }
