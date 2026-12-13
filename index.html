@@ -1,11 +1,11 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" dir="ltr" class="scroll-smooth">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Al Samad Online Quran Academy | Learn the Quran Online</title>
-    <!-- Google Analytics (GA4) - Replace G-TNWQNE067Qwith your Measurement ID -->
+
+    <!-- Google Analytics (GA4) - Replace G-XXXXXXXXXX with your Measurement ID -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -13,28 +13,35 @@
         gtag('js', new Date());
         gtag('config', 'G-XXXXXXXXXX');
     </script>
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <script>
+        /**
+         * Distinguished Navy, Parchment Ivory & Antique Gold academic theme configuration
+         * (replaces the previous emerald/teal palette with high-contrast navy & gold).
+         */
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        emeraldDeep: '#064E3B',
-                        midnightTeal: '#022C22',
-                        royalSapphire: '#0F172A',
-                        ivoryWarm: '#FAF8F3',
-                        sandWarm: '#F4EFE6',
-                        antiqueGold: '#D4AF37',
-                        antiqueGoldDark: '#B59024',
-                        antiqueGoldSoft: '#C5A059',
+                        navyDeep: '#0B1F3A',
+                        midnightNavy: '#061326',
+                        slateIndigo: '#142D4C',
+                        ivoryWarm: '#FAF7F0',
+                        sandWarm: '#F2ECE1',
+                        antiqueGold: '#C89D3C',
+                        antiqueGoldDark: '#9E7822',
+                        antiqueGoldSoft: '#DFBE6B',
                     },
                     fontFamily: {
                         serifDisplay: ['"Cinzel"', '"Cormorant Garamond"', 'serif'],
@@ -45,40 +52,83 @@
                     }
                 }
             }
-        }
+        };
     </script>
 
     <style>
         html[lang="en"], html[lang="fr"], html[lang="es"], html[lang="de"] { font-family: 'Plus Jakarta Sans', sans-serif; }
         html[lang="en"] .heading-font, html[lang="fr"] .heading-font, html[lang="es"] .heading-font, html[lang="de"] .heading-font { font-family: 'Cormorant Garamond', Georgia, serif; letter-spacing: -0.01em; }
         html[lang="en"] .brand-font, html[lang="fr"] .brand-font, html[lang="es"] .brand-font, html[lang="de"] .brand-font { font-family: 'Cinzel', serif; }
-        html[lang="ur"] { font-family: 'Noto Nastaliq Urdu', serif; }
-        html[lang="ur"] body, html[lang="ur"] p, html[lang="ur"] span, html[lang="ur"] button, html[lang="ur"] a, html[lang="ur"] input, html[lang="ur"] select, html[lang="ur"] label { font-family: 'Noto Nastaliq Urdu', serif !important; line-height: 2.2 !important; }
-        html[lang="ur"] .heading-font, html[lang="ur"] .brand-font { font-family: 'Noto Nastaliq Urdu', serif !important; line-height: 2.0 !important; }
-        html[lang="ar"] { font-family: 'Amiri', serif; }
-        html[lang="ar"] body, html[lang="ar"] p, html[lang="ar"] span, html[lang="ar"] button, html[lang="ar"] a, html[lang="ar"] input, html[lang="ar"] select, html[lang="ar"] label { font-family: 'Amiri', serif !important; line-height: 1.85 !important; }
-        html[lang="ar"] .heading-font, html[lang="ar"] .brand-font { font-family: 'Amiri', serif !important; line-height: 1.65 !important; }
 
+        html[lang="ur"] { font-family: 'Noto Nastaliq Urdu', serif; }
+        html[lang="ur"] body, html[lang="ur"] p, html[lang="ur"] span, html[lang="ur"] button, html[lang="ur"] a, html[lang="ur"] input, html[lang="ur"] select, html[lang="ur"] label {
+            font-family: 'Noto Nastaliq Urdu', serif !important;
+            line-height: 2.15 !important;
+        }
+        html[lang="ur"] .heading-font, html[lang="ur"] .brand-font {
+            font-family: 'Noto Nastaliq Urdu', serif !important;
+            line-height: 1.95 !important;
+        }
+
+        html[lang="ar"] { font-family: 'Amiri', serif; }
+        html[lang="ar"] body, html[lang="ar"] p, html[lang="ar"] span, html[lang="ar"] button, html[lang="ar"] a, html[lang="ar"] input, html[lang="ar"] select, html[lang="ar"] label {
+            font-family: 'Amiri', serif !important;
+            line-height: 1.85 !important;
+        }
+        html[lang="ar"] .heading-font, html[lang="ar"] .brand-font {
+            font-family: 'Amiri', serif !important;
+            line-height: 1.65 !important;
+        }
+
+        /* Subtle geometric Islamic star lattice pattern in antique gold & navy */
         .islamic-pattern {
-            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M11.7 11.7L68.3 68.3M68.3 11.7L11.7 68.3'/%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C89D3C' stroke-width='0.75' stroke-opacity='0.15'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M11.7 11.7L68.3 68.3M68.3 11.7L11.7 68.3'/%3E%3C/g%3E%3C/svg%3E");
         }
+
         .islamic-pattern-light {
-            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23064E3B' stroke-width='0.75' stroke-opacity='0.06'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Crect x='20' y='20' width='40' height='40' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230B1F3A' stroke-width='0.75' stroke-opacity='0.06'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Crect x='20' y='20' width='40' height='40' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
         }
-        .course-card { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease; }
-        .course-card:hover { transform: translateY(-6px); border-color: #D4AF37; box-shadow: 0 20px 35px -10px rgba(6, 78, 59, 0.12), 0 0 20px rgba(212, 175, 55, 0.18); }
+
+        .course-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .course-card:hover {
+            transform: translateY(-6px);
+            border-color: #C89D3C;
+            box-shadow: 0 20px 35px -10px rgba(11, 31, 58, 0.16), 0 0 22px rgba(200, 157, 60, 0.18);
+        }
+
+        .nav-page-link.active-page {
+            color: #9E7822;
+            font-weight: 700;
+            position: relative;
+        }
+        .nav-page-link.active-page::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #C89D3C;
+            border-radius: 999px;
+        }
+
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #FAF8F3; }
-        ::-webkit-scrollbar-thumb { background: #064E3B; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+        ::-webkit-scrollbar-track { background: #FAF7F0; }
+        ::-webkit-scrollbar-thumb { background: #0B1F3A; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #C89D3C; }
     </style>
 </head>
-<body class="bg-ivoryWarm text-slate-800 antialiased selection:bg-antiqueGold selection:text-midnightTeal overflow-x-hidden">
 
-    <!-- TOP LANGUAGE, SOCIAL MEDIA & CONTACT BAR -->
-    <div class="bg-midnightTeal text-ivoryWarm/90 border-b border-antiqueGold/25 text-xs sm:text-sm relative z-50">
+<body class="bg-ivoryWarm text-slate-800 antialiased selection:bg-antiqueGold selection:text-midnightNavy overflow-x-hidden">
+
+    <!-- ===================================================================== -->
+    <!-- TOP BAR: WHATSAPP NUMBERS, SOCIAL MEDIA LINKS & LANGUAGE SWITCHER      -->
+    <!-- ===================================================================== -->
+    <div class="bg-midnightNavy text-ivoryWarm/90 border-b border-antiqueGold/25 text-xs sm:text-sm relative z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col lg:flex-row items-center justify-between gap-2">
-            <!-- Quick Direct Numbers & Social Media Icons -->
+            <!-- Direct WhatsApp & Social Channels -->
             <div class="flex flex-wrap items-center justify-center gap-3 text-xs">
                 <a href="https://wa.me/923241745886" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-antiqueGold transition-colors">
                     <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
@@ -90,8 +140,9 @@
                     <span dir="ltr">+92 316 0476714</span>
                 </a>
                 <span class="text-antiqueGold/40 hidden sm:inline">|</span>
-                <!-- Dedicated Social Media Bar -->
-                <div class="flex items-center gap-2">
+
+                <!-- Social Media Icons -->
+                <div class="flex items-center gap-2" aria-label="Social Media Channels">
                     <a id="top-yt-link" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" class="w-6 h-6 rounded-full bg-red-600/20 hover:bg-red-600 text-red-400 hover:text-white flex items-center justify-center transition-all">
                         <i class="fa-brands fa-youtube text-xs"></i>
                     </a>
@@ -104,66 +155,76 @@
                 </div>
             </div>
 
-            <!-- Interactive Multi-Language Switcher -->
+            <!-- Multi-Language Switcher -->
             <div class="flex flex-wrap items-center justify-center gap-1 sm:gap-1.5" role="group" aria-label="Language Selector">
                 <span class="text-antiqueGold/80 text-xs me-1 hidden sm:inline"><i class="fa-solid fa-globe me-1"></i></span>
-                <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all bg-antiqueGold text-midnightTeal shadow-sm">🇬🇧 EN</button>
-                <button onclick="setLanguage('ur')" data-lang-btn="ur" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-emeraldDeep hover:text-antiqueGold">🇵🇰 اردو</button>
-                <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-emeraldDeep hover:text-antiqueGold">🇸🇦 العربية</button>
-                <button onclick="setLanguage('fr')" data-lang-btn="fr" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-emeraldDeep hover:text-antiqueGold">🇫🇷 FR</button>
-                <button onclick="setLanguage('es')" data-lang-btn="es" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-emeraldDeep hover:text-antiqueGold">🇪🇸 ES</button>
-                <button onclick="setLanguage('de')" data-lang-btn="de" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-emeraldDeep hover:text-antiqueGold">🇩🇪 DE</button>
+                <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all bg-antiqueGold text-midnightNavy shadow-sm">🇬🇧 EN</button>
+                <button type="button" onclick="setLanguage('ur')" data-lang-btn="ur" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-navyDeep hover:text-antiqueGold">🇵🇰 اردو</button>
+                <button type="button" onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-navyDeep hover:text-antiqueGold">🇸🇦 العربية</button>
+                <button type="button" onclick="setLanguage('fr')" data-lang-btn="fr" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-navyDeep hover:text-antiqueGold">🇫🇷 FR</button>
+                <button type="button" onclick="setLanguage('es')" data-lang-btn="es" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-navyDeep hover:text-antiqueGold">🇪🇸 ES</button>
+                <button type="button" onclick="setLanguage('de')" data-lang-btn="de" class="lang-btn px-2.5 py-1 rounded-md text-xs font-medium transition-all text-ivoryWarm/85 hover:bg-navyDeep hover:text-antiqueGold">🇩🇪 DE</button>
             </div>
         </div>
     </div>
 
-    <!-- STICKY NAVIGATION HEADER -->
+    <!-- ===================================================================== -->
+    <!-- STICKY HEADER WITH DEDICATED MULTI-PAGE / SECTION NAVIGATION          -->
+    <!-- ===================================================================== -->
     <header class="sticky top-0 z-40 bg-ivoryWarm/95 backdrop-blur-md border-b border-antiqueGold/30 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <a href="#home" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emeraldDeep to-midnightTeal border border-antiqueGold flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <!-- Brand Logo -->
+                <a href="#home" onclick="switchPageView('home')" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-navyDeep to-midnightNavy border border-antiqueGold flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
                         <svg class="w-6 h-6 text-antiqueGold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                             <path d="M12 2L14.8 7.2L20.5 6.5L18.2 12L20.5 17.5L14.8 16.8L12 22L9.2 16.8L3.5 17.5L5.8 12L3.5 6.5L9.2 7.2L12 2Z"/>
                             <circle cx="12" cy="12" r="3.5"/>
                         </svg>
                     </div>
                     <div>
-                        <span data-i18n="brandName" class="brand-font block text-base sm:text-lg font-bold text-midnightTeal tracking-wide">Al Samad Online Quran Academy</span>
+                        <span data-i18n="brandName" class="brand-font block text-base sm:text-lg font-bold text-midnightNavy tracking-wide">Al Samad Online Quran Academy</span>
                         <span data-i18n="brandTagline" class="block text-[11px] uppercase tracking-widest text-antiqueGoldDark font-semibold">Global Quranic Excellence</span>
                     </div>
                 </a>
 
-                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
-                    <a href="#home" data-i18n="navHome" class="hover:text-emeraldDeep transition-colors">Home</a>
-                    <a href="#courses" data-i18n="navCourses" class="hover:text-emeraldDeep transition-colors">Courses</a>
-                    <a href="#live-classroom" class="hover:text-emeraldDeep transition-colors">Live Apps</a>
-                    <a href="#teachers-section" class="hover:text-emeraldDeep transition-colors">Teachers & Videos</a>
-                    <a href="#why-us" data-i18n="navWhyUs" class="hover:text-emeraldDeep transition-colors">Why Us</a>
-                    <a href="#demo-booking" data-i18n="navFreeDemo" class="hover:text-emeraldDeep transition-colors">Free Demo</a>
+                <!-- Desktop Page Navigation (Supports both dedicated page focus & full scroll) -->
+                <nav class="hidden xl:flex items-center gap-5 text-sm font-medium text-slate-700" aria-label="Main Navigation">
+                    <a href="#home" data-page="home" onclick="switchPageView('home')" data-i18n="navHome" class="nav-page-link active-page hover:text-navyDeep transition-colors">Home</a>
+                    <a href="#courses" data-page="courses" onclick="switchPageView('courses')" data-i18n="navCourses" class="nav-page-link hover:text-navyDeep transition-colors">Courses</a>
+                    <a href="#books-gallery" data-page="books" onclick="switchPageView('books')" class="nav-page-link hover:text-navyDeep transition-colors">Quran &amp; Books</a>
+                    <a href="#teachers-section" data-page="teachers" onclick="switchPageView('teachers')" class="nav-page-link hover:text-navyDeep transition-colors">Teachers &amp; Media</a>
+                    <a href="#why-us" data-page="why" onclick="switchPageView('why')" data-i18n="navWhyUs" class="nav-page-link hover:text-navyDeep transition-colors">Why Choose Us</a>
+                    <a href="#demo-booking" data-page="demo" onclick="switchPageView('demo')" data-i18n="navFreeDemo" class="nav-page-link hover:text-navyDeep transition-colors">Free Demo</a>
+                    <button type="button" onclick="switchPageView('all')" class="text-xs px-2.5 py-1 rounded-md bg-sandWarm hover:bg-antiqueGold/25 text-midnightNavy border border-antiqueGold/40 font-semibold transition-colors">
+                        All Pages
+                    </button>
                 </nav>
 
+                <!-- CTA & Mobile Toggle -->
                 <div class="flex items-center gap-3">
-                    <button onclick="openDemoModal()" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emeraldDeep hover:bg-midnightTeal text-ivoryWarm border border-antiqueGold/60 text-sm font-semibold shadow-md hover:shadow-lg transition-all">
+                    <button type="button" onclick="openDemoModal()" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navyDeep hover:bg-midnightNavy text-ivoryWarm border border-antiqueGold/70 text-sm font-semibold shadow-md hover:shadow-lg transition-all">
                         <i class="fa-solid fa-calendar-check text-antiqueGold"></i>
                         <span data-i18n="btnBookDemo">Book Free Demo Class</span>
                     </button>
-                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-midnightTeal hover:bg-emeraldDeep/10 transition-colors" aria-label="Toggle Menu">
+                    <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl text-midnightNavy hover:bg-navyDeep/10 transition-colors" aria-label="Toggle Menu">
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
                 </div>
             </div>
         </div>
 
-        <div id="mobileMenu" class="hidden lg:hidden bg-ivoryWarm border-t border-antiqueGold/20 px-4 pt-3 pb-5 space-y-2 shadow-lg">
-            <a href="#home" onclick="toggleMobileMenu()" data-i18n="navHome" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Home</a>
-            <a href="#courses" onclick="toggleMobileMenu()" data-i18n="navCourses" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Courses</a>
-            <a href="#live-classroom" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Live Apps (Zoom & Teams)</a>
-            <a href="#teachers-section" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Teachers & Videos</a>
-            <a href="#why-us" onclick="toggleMobileMenu()" data-i18n="navWhyUs" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Why Choose Us</a>
-            <a href="#demo-booking" onclick="toggleMobileMenu()" data-i18n="navFreeDemo" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-emeraldDeep/10 font-medium">Free Demo</a>
+        <!-- Mobile Collapsible Navigation Menu -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-ivoryWarm border-t border-antiqueGold/25 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu(); switchPageView('home');" data-i18n="navHome" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Home</a>
+            <a href="#courses" onclick="toggleMobileMenu(); switchPageView('courses');" data-i18n="navCourses" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Courses</a>
+            <a href="#books-gallery" onclick="toggleMobileMenu(); switchPageView('books');" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Quran &amp; Books Gallery</a>
+            <a href="#live-classroom" onclick="toggleMobileMenu();" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Live Apps (Zoom, Teams, Meet)</a>
+            <a href="#teachers-section" onclick="toggleMobileMenu(); switchPageView('teachers');" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Teachers, Videos &amp; Social</a>
+            <a href="#why-us" onclick="toggleMobileMenu(); switchPageView('why');" data-i18n="navWhyUs" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Why Choose Us</a>
+            <a href="#demo-booking" onclick="toggleMobileMenu(); switchPageView('demo');" data-i18n="navFreeDemo" class="block px-3 py-2 rounded-lg text-slate-800 hover:bg-navyDeep/10 font-medium">Free Demo</a>
             <div class="pt-2">
-                <button onclick="toggleMobileMenu(); openDemoModal();" class="w-full py-3 rounded-xl bg-emeraldDeep text-ivoryWarm border border-antiqueGold font-semibold flex items-center justify-center gap-2">
+                <button type="button" onclick="toggleMobileMenu(); openDemoModal();" class="w-full py-3 rounded-xl bg-navyDeep text-ivoryWarm border border-antiqueGold font-semibold flex items-center justify-center gap-2">
                     <i class="fa-solid fa-calendar-check text-antiqueGold"></i>
                     <span data-i18n="btnBookDemo">Book Free Demo Class</span>
                 </button>
@@ -171,15 +232,17 @@
         </div>
     </header>
 
-    <!-- THEME 1: ROYAL EMERALD HERO SECTION -->
-    <section id="home" class="relative bg-gradient-to-br from-midnightTeal via-emeraldDeep to-midnightTeal text-ivoryWarm overflow-hidden">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 1: HERO SECTION (DEEP NAVY & ANTIQUE GOLD)              -->
+    <!-- ===================================================================== -->
+    <section id="home" class="page-section relative bg-gradient-to-br from-midnightNavy via-navyDeep to-midnightNavy text-ivoryWarm overflow-hidden">
         <div class="absolute inset-0 islamic-pattern opacity-90 pointer-events-none"></div>
         <div class="absolute -top-24 -end-24 w-96 h-96 bg-antiqueGold/15 rounded-full blur-3xl pointer-events-none"></div>
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-white/10 border border-antiqueGold/40 backdrop-blur-sm">
+                    <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-white/10 border border-antiqueGold/45 backdrop-blur-sm">
                         <span class="text-antiqueGold font-arabic text-lg">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</span>
                         <span class="w-1.5 h-1.5 rounded-full bg-antiqueGold"></span>
                         <span data-i18n="heroBadge" class="text-xs font-semibold uppercase tracking-wider text-antiqueGold">Free Demo Class Available!</span>
@@ -198,12 +261,12 @@
                     </p>
 
                     <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                        <button onclick="openDemoModal()" class="px-7 py-4 rounded-xl bg-gradient-to-r from-antiqueGold to-antiqueGoldSoft hover:from-amber-400 hover:to-antiqueGold text-midnightTeal font-bold text-base shadow-xl shadow-black/25 hover:scale-[1.02] transition-all flex items-center justify-center gap-2.5">
+                        <button type="button" onclick="openDemoModal()" class="px-7 py-4 rounded-xl bg-gradient-to-r from-antiqueGold to-antiqueGoldSoft hover:from-amber-300 hover:to-antiqueGold text-midnightNavy font-bold text-base shadow-xl shadow-black/30 hover:scale-[1.02] transition-all flex items-center justify-center gap-2.5">
                             <i class="fa-solid fa-sparkles"></i>
                             <span data-i18n="btnBookDemo">Book Free Demo Class</span>
                         </button>
 
-                        <button onclick="openWhatsAppSelector()" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-antiqueGold/60 font-semibold text-base backdrop-blur-sm transition-all flex items-center justify-center gap-2.5">
+                        <button type="button" onclick="openWhatsAppSelector()" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-antiqueGold/60 font-semibold text-base backdrop-blur-sm transition-all flex items-center justify-center gap-2.5">
                             <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
                             <span data-i18n="btnChatWhatsapp">Chat on WhatsApp</span>
                         </button>
@@ -220,29 +283,31 @@
                         </div>
                         <div>
                             <div class="text-2xl sm:text-3xl font-bold text-antiqueGold heading-font">100%</div>
-                            <div data-i18n="stat3" class="text-xs sm:text-sm text-ivoryWarm/80">Male & Female Tutors</div>
+                            <div data-i18n="stat3" class="text-xs sm:text-sm text-ivoryWarm/80">Male &amp; Female Tutors</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right Showcase Card -->
+                <!-- Right Showcase Card with Quran Pak Artwork + Direct WhatsApp -->
                 <div class="lg:col-span-5">
-                    <div class="relative rounded-3xl bg-gradient-to-b from-white/12 to-white/5 border border-antiqueGold/40 p-6 sm:p-8 backdrop-blur-md shadow-2xl">
-                        <div class="text-center pb-6 border-b border-antiqueGold/25">
-                            <div class="w-16 h-16 mx-auto mb-3 rounded-2xl bg-antiqueGold/20 border border-antiqueGold flex items-center justify-center text-antiqueGold text-2xl">
-                                <i class="fa-solid fa-book-quran"></i>
-                            </div>
+                    <div class="relative rounded-3xl bg-gradient-to-b from-white/12 to-white/5 border border-antiqueGold/45 p-6 sm:p-7 backdrop-blur-md shadow-2xl">
+                        <div class="text-center pb-5 border-b border-antiqueGold/25">
+                            <img
+                                id="heroQuranPakArt"
+                                alt="Illuminated Quran Pak Mushaf Illustration"
+                                class="w-full h-44 object-cover rounded-2xl border border-antiqueGold/50 shadow-lg mb-4 bg-midnightNavy"
+                            >
                             <p class="font-arabic text-2xl sm:text-3xl text-antiqueGold mb-2" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p>
                             <p data-i18n="hadithQuote" class="text-xs sm:text-sm text-ivoryWarm/85 italic">
                                 "The best among you are those who learn the Quran and teach it." — Sahih al-Bukhari
                             </p>
                         </div>
 
-                        <div class="pt-6 space-y-3">
+                        <div class="pt-5 space-y-3">
                             <p data-i18n="quickConnectLabel" class="text-xs font-semibold uppercase tracking-wider text-antiqueGold text-center">
-                                Direct Admissions & WhatsApp Support
+                                Direct Admissions &amp; WhatsApp Support
                             </p>
-                            <a href="https://wa.me/923241745886?text=Assalam-o-Alaikum%20Al%20Samad%20Online%20Quran%20Academy!" target="_blank" rel="noopener" class="flex items-center justify-between p-3.5 rounded-xl bg-midnightTeal/80 hover:bg-midnightTeal border border-antiqueGold/35 transition-all group">
+                            <a href="https://wa.me/923241745886?text=Assalam-o-Alaikum%20Al%20Samad%20Online%20Quran%20Academy!" target="_blank" rel="noopener" class="flex items-center justify-between p-3.5 rounded-xl bg-midnightNavy/85 hover:bg-midnightNavy border border-antiqueGold/35 transition-all group">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center"><i class="fa-brands fa-whatsapp text-lg"></i></span>
                                     <div>
@@ -253,7 +318,7 @@
                                 <i class="fa-solid fa-arrow-up-right-from-square text-antiqueGold text-xs"></i>
                             </a>
 
-                            <a href="https://wa.me/923160476714?text=Assalam-o-Alaikum%20Al%20Samad%20Online%20Quran%20Academy!" target="_blank" rel="noopener" class="flex items-center justify-between p-3.5 rounded-xl bg-midnightTeal/80 hover:bg-midnightTeal border border-antiqueGold/35 transition-all group">
+                            <a href="https://wa.me/923160476714?text=Assalam-o-Alaikum%20Al%20Samad%20Online%20Quran%20Academy!" target="_blank" rel="noopener" class="flex items-center justify-between p-3.5 rounded-xl bg-midnightNavy/85 hover:bg-midnightNavy border border-antiqueGold/35 transition-all group">
                                 <div class="flex items-center gap-3">
                                     <span class="w-9 h-9 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center"><i class="fa-brands fa-whatsapp text-lg"></i></span>
                                     <div>
@@ -270,15 +335,17 @@
         </div>
     </section>
 
-    <!-- THEME 2: SAPPHIRE SLATE LIVE CLASSROOM APPS (ZOOM, MS TEAMS & GOOGLE MEET) -->
-    <section id="live-classroom" class="py-16 sm:py-20 bg-gradient-to-r from-slate-900 via-royalSapphire to-slate-900 text-white border-b-2 border-antiqueGold/40 relative overflow-hidden">
+    <!-- ===================================================================== -->
+    <!-- LIVE CLASSROOM APPS (ZOOM, MICROSOFT TEAMS & GOOGLE MEET)            -->
+    <!-- ===================================================================== -->
+    <section id="live-classroom" class="page-section py-16 sm:py-20 bg-gradient-to-r from-midnightNavy via-slateIndigo to-midnightNavy text-white border-b-2 border-antiqueGold/40 relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
-                <span class="inline-block px-4 py-1 rounded-full bg-sky-400/15 text-sky-300 border border-sky-400/30 text-xs font-bold uppercase tracking-widest">
+                <span class="inline-block px-4 py-1 rounded-full bg-antiqueGold/15 text-antiqueGold border border-antiqueGold/35 text-xs font-bold uppercase tracking-widest">
                     Interactive Learning Platforms
                 </span>
                 <h2 class="heading-font text-3xl sm:text-4xl font-bold text-white">
-                    Join Live Classes via Zoom, Microsoft Teams & Google Meet
+                    Join Live Classes via Zoom, Microsoft Teams &amp; Google Meet
                 </h2>
                 <p class="text-slate-300 text-sm sm:text-base">
                     High-definition screen sharing, digital Quran mushaf, and crystal-clear audio on your preferred device.
@@ -297,7 +364,7 @@
                         </div>
                         <h3 class="text-xl font-bold text-white mb-2">Zoom Live Classroom</h3>
                         <p class="text-slate-300 text-sm leading-relaxed mb-5">
-                            Interactive whiteboard & screen-sharing lessons for Noorani Qaida, Tajweed, and Hifz classes.
+                            Interactive whiteboard &amp; screen-sharing lessons for Noorani Qaida, Tajweed, and Hifz classes.
                         </p>
                     </div>
                     <a id="zoom-app-btn" href="https://zoom.us/join" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
@@ -307,20 +374,20 @@
                 </div>
 
                 <!-- Microsoft Teams App Card -->
-                <div class="rounded-2xl bg-white/5 border border-indigo-400/30 p-6 backdrop-blur-sm hover:border-indigo-400 transition-all flex flex-col justify-between">
+                <div class="rounded-2xl bg-white/5 border border-amber-400/30 p-6 backdrop-blur-sm hover:border-amber-400 transition-all flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-indigo-600/30">
+                            <div class="w-12 h-12 rounded-xl bg-antiqueGold text-midnightNavy flex items-center justify-center text-2xl shadow-lg shadow-antiqueGold/25">
                                 <i class="fa-solid fa-users-rectangle"></i>
                             </div>
-                            <span class="text-xs font-bold uppercase px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300">Microsoft Teams</span>
+                            <span class="text-xs font-bold uppercase px-3 py-1 rounded-full bg-antiqueGold/20 text-antiqueGold">Microsoft Teams</span>
                         </div>
                         <h3 class="text-xl font-bold text-white mb-2">Microsoft Teams Classroom</h3>
                         <p class="text-slate-300 text-sm leading-relaxed mb-5">
-                            Enterprise-grade video sessions with organized lesson notes and progress tracking for students.
+                            Structured video sessions with organized lesson notes and progress tracking for students.
                         </p>
                     </div>
-                    <a id="teams-app-btn" href="https://www.microsoft.com/en-us/microsoft-teams/join-a-meeting" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
+                    <a id="teams-app-btn" href="https://www.microsoft.com/en-us/microsoft-teams/join-a-meeting" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-xl bg-antiqueGold hover:bg-antiqueGoldSoft text-midnightNavy font-bold text-sm text-center transition-colors flex items-center justify-center gap-2">
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
                         <span>Launch / Join MS Teams</span>
                     </a>
@@ -351,19 +418,21 @@
         </div>
     </section>
 
-    <!-- THEME 3: WARM IVORY COURSES & PROGRAMS SECTION -->
-    <section id="courses" class="py-20 sm:py-24 bg-ivoryWarm islamic-pattern-light relative">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 2: COURSES CATALOG WITH BOOK COVERS                    -->
+    <!-- ===================================================================== -->
+    <section id="courses" class="page-section py-20 sm:py-24 bg-ivoryWarm islamic-pattern-light relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span data-i18n="coursesEyebrow" class="inline-block px-4 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep border border-emeraldDeep/20 text-xs font-bold uppercase tracking-widest">
+                <span data-i18n="coursesEyebrow" class="inline-block px-4 py-1 rounded-full bg-navyDeep/10 text-navyDeep border border-navyDeep/20 text-xs font-bold uppercase tracking-widest">
                     Structured Curriculum
                 </span>
-                <h2 data-i18n="coursesHeading" class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightTeal">
+                <h2 data-i18n="coursesHeading" class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightNavy">
                     What We Provide
                 </h2>
                 <div class="w-24 h-1 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mx-auto rounded-full"></div>
                 <p data-i18n="coursesSubheading" class="text-slate-600 text-base sm:text-lg">
-                    Comprehensive, step-by-step Islamic and Quranic programs tailored for children, beginners, and adults across the globe.
+                    Comprehensive, step-by-step Islamic and Quranic programs with dedicated book guides for children, beginners, and adults worldwide.
                 </p>
             </div>
 
@@ -371,52 +440,77 @@
         </div>
     </section>
 
-    <!-- THEME 4: GOLDEN SAND TEACHERS, VIDEO GALLERY & SOCIAL MEDIA HUB -->
-    <section id="teachers-section" class="py-20 sm:py-24 bg-sandWarm border-y border-antiqueGold/30 relative">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 3: QURAN PAK & ISLAMIC BOOKS SHOWCASE GALLERY          -->
+    <!-- ===================================================================== -->
+    <section id="books-gallery" class="page-section py-20 sm:py-24 bg-sandWarm border-y border-antiqueGold/35 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
-                <span class="inline-block px-4 py-1 rounded-full bg-antiqueGold/20 text-antiqueGoldDark border border-antiqueGold/40 text-xs font-bold uppercase tracking-widest">
-                    Faculty & Media Gallery
+                <span class="inline-block px-4 py-1 rounded-full bg-navyDeep text-antiqueGold border border-antiqueGold/40 text-xs font-bold uppercase tracking-widest">
+                    Sacred Texts &amp; Study Books
                 </span>
-                <h2 class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightTeal">
-                    Our Qualified Teachers & Recitation Videos
+                <h2 class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightNavy">
+                    Quran Pak &amp; Academy Study Books
                 </h2>
                 <div class="w-24 h-1 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mx-auto rounded-full"></div>
                 <p class="text-slate-600 text-base sm:text-lg">
-                    Meet our certified Male & Female Quran instructors and watch sample Tilawat and lesson demonstrations.
+                    Visual study editions of the Noble Quran (Quran Pak), Noorani Qaida, Tajweed manuals, Hadith collections, and Islamic studies books used in our live classes.
+                </p>
+            </div>
+
+            <div id="booksShowcaseGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 4: TEACHERS, VIDEO GALLERY & SOCIAL MEDIA HUB          -->
+    <!-- ===================================================================== -->
+    <section id="teachers-section" class="page-section py-20 sm:py-24 bg-ivoryWarm border-b border-antiqueGold/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+                <span class="inline-block px-4 py-1 rounded-full bg-antiqueGold/20 text-antiqueGoldDark border border-antiqueGold/40 text-xs font-bold uppercase tracking-widest">
+                    Faculty &amp; Media Gallery
+                </span>
+                <h2 class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightNavy">
+                    Our Qualified Teachers &amp; Recitation Videos
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mx-auto rounded-full"></div>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Meet our certified Male &amp; Female Quran instructors and watch sample Tilawat and lesson demonstrations.
                 </p>
             </div>
 
             <div id="asa-public-team" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 mb-16">
                 <div class="bg-white rounded-3xl p-6 text-center border border-antiqueGold/35 shadow-sm">
-                    <div class="w-24 h-24 rounded-full bg-emeraldDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold">
+                    <div class="w-24 h-24 rounded-full bg-navyDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold">
                         <i class="fa-solid fa-user-tie"></i>
                     </div>
-                    <h3 class="font-bold text-lg text-midnightTeal">Certified Male Qaris</h3>
-                    <p class="text-xs font-semibold text-antiqueGoldDark uppercase tracking-wider mt-1">Tajweed & Hifz Specialists</p>
-                    <p class="text-sm text-slate-600 mt-3">Experienced teachers for kids and brothers with fluent English & Urdu communication.</p>
+                    <h3 class="font-bold text-lg text-midnightNavy">Certified Male Qaris</h3>
+                    <p class="text-xs font-semibold text-antiqueGoldDark uppercase tracking-wider mt-1">Tajweed &amp; Hifz Specialists</p>
+                    <p class="text-sm text-slate-600 mt-3">Experienced teachers for kids and brothers with fluent English &amp; Urdu communication.</p>
                 </div>
 
                 <div class="bg-white rounded-3xl p-6 text-center border border-antiqueGold/35 shadow-sm">
-                    <div class="w-24 h-24 rounded-full bg-emeraldDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold">
+                    <div class="w-24 h-24 rounded-full bg-navyDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold">
                         <i class="fa-solid fa-user-graduate"></i>
                     </div>
-                    <h3 class="font-bold text-lg text-midnightTeal">Certified Female Qariahs</h3>
-                    <p class="text-xs font-semibold text-antiqueGoldDark uppercase tracking-wider mt-1">For Sisters & Young Kids</p>
+                    <h3 class="font-bold text-lg text-midnightNavy">Certified Female Qariahs</h3>
+                    <p class="text-xs font-semibold text-antiqueGoldDark uppercase tracking-wider mt-1">For Sisters &amp; Young Kids</p>
                     <p class="text-sm text-slate-600 mt-3">Dedicated, patient female tutors providing a comfortable learning environment.</p>
                 </div>
             </div>
 
             <div id="asa-video-gallery-wrapper" class="hidden mb-16">
-                <h3 class="heading-font text-2xl sm:text-3xl font-bold text-midnightTeal text-center mb-8">
-                    Featured Academy Videos & Lessons
+                <h3 class="heading-font text-2xl sm:text-3xl font-bold text-midnightNavy text-center mb-8">
+                    Featured Academy Videos &amp; Lessons
                 </h3>
                 <div id="asa-public-videos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
             </div>
 
+            <!-- Social Media Hub -->
             <div id="media-hub" class="bg-white rounded-3xl p-8 sm:p-10 border-2 border-antiqueGold/40 shadow-lg">
                 <div class="text-center max-w-2xl mx-auto mb-8">
-                    <h3 class="heading-font text-2xl sm:text-3xl font-bold text-midnightTeal">
+                    <h3 class="heading-font text-2xl sm:text-3xl font-bold text-midnightNavy">
                         Connect With Al Samad Academy on Social Media
                     </h3>
                     <p class="text-slate-600 text-sm sm:text-base mt-2">
@@ -430,9 +524,9 @@
                             <i class="fa-brands fa-youtube"></i>
                         </div>
                         <div>
-                            <span class="block text-xs font-bold uppercase tracking-wider text-red-600 group-hover:text-red-100">Watch & Subscribe</span>
+                            <span class="block text-xs font-bold uppercase tracking-wider text-red-600 group-hover:text-red-100">Watch &amp; Subscribe</span>
                             <span class="block text-lg font-bold text-slate-900 group-hover:text-white">YouTube Channel</span>
-                            <span class="text-xs text-slate-600 group-hover:text-white/90">Tilawat & Tajweed Lessons</span>
+                            <span class="text-xs text-slate-600 group-hover:text-white/90">Tilawat &amp; Tajweed Lessons</span>
                         </div>
                     </a>
 
@@ -441,9 +535,9 @@
                             <i class="fa-brands fa-facebook-f"></i>
                         </div>
                         <div>
-                            <span class="block text-xs font-bold uppercase tracking-wider text-blue-600 group-hover:text-blue-100">Like & Follow</span>
+                            <span class="block text-xs font-bold uppercase tracking-wider text-blue-600 group-hover:text-blue-100">Like &amp; Follow</span>
                             <span class="block text-lg font-bold text-slate-900 group-hover:text-white">Facebook Page</span>
-                            <span class="text-xs text-slate-600 group-hover:text-white/90">Community & Announcements</span>
+                            <span class="text-xs text-slate-600 group-hover:text-white/90">Community &amp; Announcements</span>
                         </div>
                     </a>
 
@@ -452,9 +546,9 @@
                             <i class="fa-brands fa-instagram"></i>
                         </div>
                         <div>
-                            <span class="block text-xs font-bold uppercase tracking-wider text-pink-600 group-hover:text-pink-100">Daily Reels & Duas</span>
+                            <span class="block text-xs font-bold uppercase tracking-wider text-pink-600 group-hover:text-pink-100">Daily Reels &amp; Duas</span>
                             <span class="block text-lg font-bold text-slate-900 group-hover:text-white">Instagram Official</span>
-                            <span class="text-xs text-slate-600 group-hover:text-white/90">Short Reminders & Clips</span>
+                            <span class="text-xs text-slate-600 group-hover:text-white/90">Short Reminders &amp; Clips</span>
                         </div>
                     </a>
                 </div>
@@ -462,14 +556,16 @@
         </div>
     </section>
 
-    <!-- THEME 5: CRISP PEARL WHITE WHY CHOOSE US SECTION -->
-    <section id="why-us" class="py-20 sm:py-24 bg-white border-b border-antiqueGold/25 relative">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 5: WHY CHOOSE US                                     -->
+    <!-- ===================================================================== -->
+    <section id="why-us" class="page-section py-20 sm:py-24 bg-white border-b border-antiqueGold/25 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
                 <span data-i18n="whyEyebrow" class="inline-block px-4 py-1 rounded-full bg-antiqueGold/15 text-antiqueGoldDark border border-antiqueGold/30 text-xs font-bold uppercase tracking-widest">
                     Academy Excellence
                 </span>
-                <h2 data-i18n="whyHeading" class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightTeal">
+                <h2 data-i18n="whyHeading" class="heading-font text-3xl sm:text-4xl lg:text-5xl font-bold text-midnightNavy">
                     Why Choose Al Samad Academy
                 </h2>
                 <div class="w-24 h-1 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mx-auto rounded-full"></div>
@@ -480,40 +576,40 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
                 <div class="p-7 rounded-2xl bg-ivoryWarm border border-antiqueGold/25 hover:border-antiqueGold transition-all shadow-sm">
-                    <div class="w-12 h-12 rounded-xl bg-emeraldDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-video"></i></div>
-                    <h3 data-i18n="feat1Title" class="heading-font text-2xl font-bold text-midnightTeal mb-2">One-to-One Live Online Classes</h3>
+                    <div class="w-12 h-12 rounded-xl bg-navyDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-video"></i></div>
+                    <h3 data-i18n="feat1Title" class="heading-font text-2xl font-bold text-midnightNavy mb-2">One-to-One Live Online Classes</h3>
                     <p data-i18n="feat1Desc" class="text-slate-600 text-sm sm:text-base leading-relaxed">Personalized individual attention via Zoom, MS Teams, or Google Meet so every student learns at their own pace with immediate teacher feedback.</p>
                 </div>
 
                 <div class="p-7 rounded-2xl bg-ivoryWarm border border-antiqueGold/25 hover:border-antiqueGold transition-all shadow-sm">
-                    <div class="w-12 h-12 rounded-xl bg-emeraldDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-children"></i></div>
-                    <h3 data-i18n="feat2Title" class="heading-font text-2xl font-bold text-midnightTeal mb-2">Separate Classes for Kids & Adults</h3>
+                    <div class="w-12 h-12 rounded-xl bg-navyDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-children"></i></div>
+                    <h3 data-i18n="feat2Title" class="heading-font text-2xl font-bold text-midnightNavy mb-2">Separate Classes for Kids &amp; Adults</h3>
                     <p data-i18n="feat2Desc" class="text-slate-600 text-sm sm:text-base leading-relaxed">Age-appropriate teaching methodologies—engaging and patient guidance for young learners, and respectful, structured lessons for busy adults.</p>
                 </div>
 
                 <div class="p-7 rounded-2xl bg-ivoryWarm border border-antiqueGold/25 hover:border-antiqueGold transition-all shadow-sm">
-                    <div class="w-12 h-12 rounded-xl bg-emeraldDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-user-graduate"></i></div>
-                    <h3 data-i18n="feat3Title" class="heading-font text-2xl font-bold text-midnightTeal mb-2">Qualified Male & Female Teachers</h3>
+                    <div class="w-12 h-12 rounded-xl bg-navyDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3 data-i18n="feat3Title" class="heading-font text-2xl font-bold text-midnightNavy mb-2">Qualified Male &amp; Female Teachers</h3>
                     <p data-i18n="feat3Desc" class="text-slate-600 text-sm sm:text-base leading-relaxed">Certified, experienced male and female Quran tutors fluent in Tajweed, Qira'at, and multilingual communication for sisters, children, and brothers.</p>
                 </div>
 
                 <div class="p-7 rounded-2xl bg-ivoryWarm border border-antiqueGold/25 hover:border-antiqueGold transition-all shadow-sm">
-                    <div class="w-12 h-12 rounded-xl bg-emeraldDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-heart-circle-check"></i></div>
-                    <h3 data-i18n="feat4Title" class="heading-font text-2xl font-bold text-midnightTeal mb-2">Easy, Friendly & Effective Teaching</h3>
+                    <div class="w-12 h-12 rounded-xl bg-navyDeep text-antiqueGold flex items-center justify-center text-xl mb-5 shadow"><i class="fa-solid fa-heart-circle-check"></i></div>
+                    <h3 data-i18n="feat4Title" class="heading-font text-2xl font-bold text-midnightNavy mb-2">Easy, Friendly &amp; Effective Teaching</h3>
                     <p data-i18n="feat4Desc" class="text-slate-600 text-sm sm:text-base leading-relaxed">Encouraging, interactive screen-sharing lessons that build genuine confidence in Makharij (articulation points) and fluency without stress.</p>
                 </div>
 
                 <div class="p-7 rounded-2xl bg-ivoryWarm border border-antiqueGold/25 hover:border-antiqueGold transition-all shadow-sm md:col-span-2 lg:col-span-2">
                     <div class="flex flex-col sm:flex-row sm:items-center gap-5">
-                        <div class="w-14 h-14 shrink-0 rounded-xl bg-emeraldDeep text-antiqueGold flex items-center justify-center text-2xl shadow"><i class="fa-solid fa-clock"></i></div>
+                        <div class="w-14 h-14 shrink-0 rounded-xl bg-navyDeep text-antiqueGold flex items-center justify-center text-2xl shadow"><i class="fa-solid fa-clock"></i></div>
                         <div>
-                            <h3 data-i18n="feat5Title" class="heading-font text-2xl font-bold text-midnightTeal mb-2">Flexible 24/7 Global Timings</h3>
+                            <h3 data-i18n="feat5Title" class="heading-font text-2xl font-bold text-midnightNavy mb-2">Flexible 24/7 Global Timings</h3>
                             <p data-i18n="feat5Desc" class="text-slate-600 text-sm sm:text-base leading-relaxed">Schedule morning, evening, or weekend classes around school and work—serving families across the USA, UK, Canada, Europe, Australia, UAE, and worldwide.</p>
-                            <div class="mt-3 flex flex-wrap gap-2 text-xs font-semibold text-emeraldDeep">
-                                <span class="px-2.5 py-1 rounded-md bg-emeraldDeep/10">🇺🇸 USA & Canada</span>
-                                <span class="px-2.5 py-1 rounded-md bg-emeraldDeep/10">🇬🇧 UK & Europe</span>
-                                <span class="px-2.5 py-1 rounded-md bg-emeraldDeep/10">🇦🇺 Australia</span>
-                                <span class="px-2.5 py-1 rounded-md bg-emeraldDeep/10">🇦🇪 UAE & GCC</span>
+                            <div class="mt-3 flex flex-wrap gap-2 text-xs font-semibold text-navyDeep">
+                                <span class="px-2.5 py-1 rounded-md bg-navyDeep/10">🇺🇸 USA &amp; Canada</span>
+                                <span class="px-2.5 py-1 rounded-md bg-navyDeep/10">🇬🇧 UK &amp; Europe</span>
+                                <span class="px-2.5 py-1 rounded-md bg-navyDeep/10">🇦🇺 Australia</span>
+                                <span class="px-2.5 py-1 rounded-md bg-navyDeep/10">🇦🇪 UAE &amp; GCC</span>
                             </div>
                         </div>
                     </div>
@@ -522,8 +618,10 @@
         </div>
     </section>
 
-    <!-- THEME 6: MIDNIGHT TEAL FREE DEMO CLASS BOOKING SECTION -->
-    <section id="demo-booking" class="py-20 sm:py-24 bg-gradient-to-br from-midnightTeal via-emeraldDeep to-midnightTeal text-ivoryWarm relative overflow-hidden">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 6: FREE DEMO CLASS BOOKING & WHATSAPP DISPATCH        -->
+    <!-- ===================================================================== -->
+    <section id="demo-booking" class="page-section py-20 sm:py-24 bg-gradient-to-br from-midnightNavy via-navyDeep to-midnightNavy text-ivoryWarm relative overflow-hidden">
         <div class="absolute inset-0 islamic-pattern opacity-80 pointer-events-none"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -554,7 +652,7 @@
                                         <span class="text-lg sm:text-xl font-bold text-white tracking-wide" dir="ltr">+92 324 1745886</span>
                                     </div>
                                 </div>
-                                <span class="px-3 py-1.5 rounded-lg bg-antiqueGold text-midnightTeal text-xs font-bold" data-i18n="chatNowBtn">Chat Now</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-antiqueGold text-midnightNavy text-xs font-bold" data-i18n="chatNowBtn">Chat Now</span>
                             </div>
                         </a>
 
@@ -567,7 +665,7 @@
                                         <span class="text-lg sm:text-xl font-bold text-white tracking-wide" dir="ltr">+92 316 0476714</span>
                                     </div>
                                 </div>
-                                <span class="px-3 py-1.5 rounded-lg bg-antiqueGold text-midnightTeal text-xs font-bold" data-i18n="chatNowBtn">Chat Now</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-antiqueGold text-midnightNavy text-xs font-bold" data-i18n="chatNowBtn">Chat Now</span>
                             </div>
                         </a>
                     </div>
@@ -576,19 +674,19 @@
                 <div class="lg:col-span-7">
                     <div class="bg-ivoryWarm text-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-antiqueGold/50">
                         <div class="mb-6 pb-4 border-b border-slate-200">
-                            <h3 data-i18n="formTitle" class="heading-font text-2xl sm:text-3xl font-bold text-midnightTeal">Book Your Free Demo Class</h3>
+                            <h3 data-i18n="formTitle" class="heading-font text-2xl sm:text-3xl font-bold text-midnightNavy">Book Your Free Demo Class</h3>
                             <p data-i18n="formSubtitle" class="text-sm text-slate-600 mt-1">Complete the details below to connect instantly with our academic coordinator on WhatsApp.</p>
                         </div>
 
                         <form id="inlineBookingForm" onsubmit="handleBookingSubmit(event, 'inline')" class="space-y-5">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
-                                    <label for="inlineName" data-i18n="labelStudentName" class="block text-sm font-semibold text-midnightTeal mb-1.5">Student Name *</label>
-                                    <input type="text" id="inlineName" required data-i18n-placeholder="phStudentName" placeholder="Enter student's full name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                                    <label for="inlineName" data-i18n="labelStudentName" class="block text-sm font-semibold text-midnightNavy mb-1.5">Student Name *</label>
+                                    <input type="text" id="inlineName" required data-i18n-placeholder="phStudentName" placeholder="Enter student's full name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                 </div>
                                 <div>
-                                    <label for="inlineAge" data-i18n="labelAgeGroup" class="block text-sm font-semibold text-midnightTeal mb-1.5">Age Group *</label>
-                                    <select id="inlineAge" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                                    <label for="inlineAge" data-i18n="labelAgeGroup" class="block text-sm font-semibold text-midnightNavy mb-1.5">Age Group *</label>
+                                    <select id="inlineAge" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                         <option value="Kid" data-i18n="optKid">Kid (4 - 15 Years)</option>
                                         <option value="Adult" data-i18n="optAdult">Adult (16+ Years)</option>
                                     </select>
@@ -597,12 +695,12 @@
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
-                                    <label for="inlineCourse" data-i18n="labelCourse" class="block text-sm font-semibold text-midnightTeal mb-1.5">Select Course *</label>
-                                    <select id="inlineCourse" required class="course-select-dropdown w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm"></select>
+                                    <label for="inlineCourse" data-i18n="labelCourse" class="block text-sm font-semibold text-midnightNavy mb-1.5">Select Course *</label>
+                                    <select id="inlineCourse" required class="course-select-dropdown w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm"></select>
                                 </div>
                                 <div>
-                                    <label for="inlineTeacher" data-i18n="labelTeacher" class="block text-sm font-semibold text-midnightTeal mb-1.5">Preferred Teacher *</label>
-                                    <select id="inlineTeacher" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                                    <label for="inlineTeacher" data-i18n="labelTeacher" class="block text-sm font-semibold text-midnightNavy mb-1.5">Preferred Teacher *</label>
+                                    <select id="inlineTeacher" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                         <option value="Male Teacher" data-i18n="optMale">Male Teacher</option>
                                         <option value="Female Teacher" data-i18n="optFemale">Female Teacher</option>
                                     </select>
@@ -611,42 +709,42 @@
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
-                                    <label for="inlineCountry" data-i18n="labelCountry" class="block text-sm font-semibold text-midnightTeal mb-1.5">Country / Timezone *</label>
-                                    <input type="text" id="inlineCountry" required data-i18n-placeholder="phCountry" placeholder="e.g., UK (GMT), USA (EST), UAE" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                                    <label for="inlineCountry" data-i18n="labelCountry" class="block text-sm font-semibold text-midnightNavy mb-1.5">Country / Timezone *</label>
+                                    <input type="text" id="inlineCountry" required data-i18n-placeholder="phCountry" placeholder="e.g., UK (GMT), USA (EST), UAE" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                 </div>
                                 <div>
-                                    <label for="inlineWhatsapp" data-i18n="labelWhatsapp" class="block text-sm font-semibold text-midnightTeal mb-1.5">Your WhatsApp Number *</label>
-                                    <input type="tel" id="inlineWhatsapp" required dir="ltr" placeholder="+1 234 567 8900" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                                    <label for="inlineWhatsapp" data-i18n="labelWhatsapp" class="block text-sm font-semibold text-midnightNavy mb-1.5">Your WhatsApp Number *</label>
+                                    <input type="tel" id="inlineWhatsapp" required dir="ltr" placeholder="+1 234 567 8900" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                 </div>
                             </div>
 
                             <div>
-                                <label data-i18n="labelCoordinator" class="block text-sm font-semibold text-midnightTeal mb-2">Send Request To Academy WhatsApp:</label>
+                                <label data-i18n="labelCoordinator" class="block text-sm font-semibold text-midnightNavy mb-2">Send Request To Academy WhatsApp:</label>
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <label class="flex items-center gap-3 p-3 rounded-xl bg-white border border-slate-300 cursor-pointer">
-                                        <input type="radio" name="inlineDestPhone" value="923241745886" checked class="accent-emeraldDeep w-4 h-4">
-                                        <span class="text-sm font-semibold text-midnightTeal" dir="ltr">+92 324 1745886</span>
+                                        <input type="radio" name="inlineDestPhone" value="923241745886" checked class="accent-navyDeep w-4 h-4">
+                                        <span class="text-sm font-semibold text-midnightNavy" dir="ltr">+92 324 1745886</span>
                                     </label>
                                     <label class="flex items-center gap-3 p-3 rounded-xl bg-white border border-slate-300 cursor-pointer">
-                                        <input type="radio" name="inlineDestPhone" value="923160476714" class="accent-emeraldDeep w-4 h-4">
-                                        <span class="text-sm font-semibold text-midnightTeal" dir="ltr">+92 316 0476714</span>
+                                        <input type="radio" name="inlineDestPhone" value="923160476714" class="accent-navyDeep w-4 h-4">
+                                        <span class="text-sm font-semibold text-midnightNavy" dir="ltr">+92 316 0476714</span>
                                     </label>
                                 </div>
                             </div>
 
-                            <button type="submit" class="w-full py-4 rounded-xl bg-emeraldDeep hover:bg-midnightTeal text-white border border-antiqueGold font-bold text-base shadow-lg flex items-center justify-center gap-2.5">
+                            <button type="submit" class="w-full py-4 rounded-xl bg-navyDeep hover:bg-midnightNavy text-white border border-antiqueGold font-bold text-base shadow-lg flex items-center justify-center gap-2.5">
                                 <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
-                                <span data-i18n="btnSubmitDemo">Confirm & Open WhatsApp</span>
+                                <span data-i18n="btnSubmitDemo">Confirm &amp; Open WhatsApp</span>
                             </button>
                         </form>
 
                         <div id="inlineSuccessBox" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 space-y-2">
-                            <div class="flex items-center gap-2.5 font-bold text-emeraldDeep">
+                            <div class="flex items-center gap-2.5 font-bold text-emerald-900">
                                 <i class="fa-solid fa-circle-check text-xl"></i>
                                 <span data-i18n="confirmTitle">Demo Request Prepared!</span>
                             </div>
                             <p data-i18n="confirmMsg" class="text-sm">Your free demo details have been formatted for WhatsApp. If WhatsApp did not open automatically, click the button below:</p>
-                            <a id="inlineFallbackLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-2 px-4 py-2 rounded-lg bg-emeraldDeep text-white text-xs font-bold">
+                            <a id="inlineFallbackLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-2 px-4 py-2 rounded-lg bg-navyDeep text-white text-xs font-bold">
                                 <i class="fa-brands fa-whatsapp"></i>
                                 <span data-i18n="openWhatsappAgain">Open WhatsApp Chat</span>
                             </a>
@@ -657,13 +755,15 @@
         </div>
     </section>
 
-    <!-- THEME 7: TESTIMONIALS & FAQ SECTION -->
-    <section id="faq" class="py-20 sm:py-24 bg-ivoryWarm islamic-pattern-light">
+    <!-- ===================================================================== -->
+    <!-- PAGE / SECTION 7: TESTIMONIALS & FAQ                                  -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="page-section py-20 sm:py-24 bg-ivoryWarm islamic-pattern-light">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-20">
                 <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
-                    <span data-i18n="testiEyebrow" class="inline-block px-4 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep text-xs font-bold uppercase tracking-widest">Global Community</span>
-                    <h2 data-i18n="testiHeading" class="heading-font text-3xl sm:text-4xl font-bold text-midnightTeal">Trusted by Families Worldwide</h2>
+                    <span data-i18n="testiEyebrow" class="inline-block px-4 py-1 rounded-full bg-navyDeep/10 text-navyDeep text-xs font-bold uppercase tracking-widest">Global Community</span>
+                    <h2 data-i18n="testiHeading" class="heading-font text-3xl sm:text-4xl font-bold text-midnightNavy">Trusted by Families Worldwide</h2>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
@@ -671,7 +771,7 @@
                         <div class="flex text-antiqueGold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         <p data-i18n="testi1Text" class="text-slate-600 text-sm sm:text-base italic leading-relaxed">"My two children started from Noorani Qaida and are now reading Nazra Quran fluently with proper Tajweed. Their teacher is remarkably patient and punctual."</p>
                         <div class="pt-3 border-t border-slate-100">
-                            <div data-i18n="testi1Author" class="font-bold text-midnightTeal text-sm">Amina Siddiqui</div>
+                            <div data-i18n="testi1Author" class="font-bold text-midnightNavy text-sm">Amina Siddiqui</div>
                             <div data-i18n="testi1Loc" class="text-xs text-slate-500">London, United Kingdom</div>
                         </div>
                     </div>
@@ -680,7 +780,7 @@
                         <div class="flex text-antiqueGold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         <p data-i18n="testi2Text" class="text-slate-600 text-sm sm:text-base italic leading-relaxed">"As a working professional in Texas, the flexible evening timings made it possible for me to finally improve my Tajweed and understand Quran translation."</p>
                         <div class="pt-3 border-t border-slate-100">
-                            <div data-i18n="testi2Author" class="font-bold text-midnightTeal text-sm">Tariq Mahmood</div>
+                            <div data-i18n="testi2Author" class="font-bold text-midnightNavy text-sm">Tariq Mahmood</div>
                             <div data-i18n="testi2Loc" class="text-xs text-slate-500">Houston, USA</div>
                         </div>
                     </div>
@@ -689,7 +789,7 @@
                         <div class="flex text-antiqueGold text-sm gap-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                         <p data-i18n="testi3Text" class="text-slate-600 text-sm sm:text-base italic leading-relaxed">"Having a dedicated female Quran teacher for myself and my daughter gave us complete comfort. Highly recommend Al Samad Online Quran Academy."</p>
                         <div class="pt-3 border-t border-slate-100">
-                            <div data-i18n="testi3Author" class="font-bold text-midnightTeal text-sm">Fatima Al-Mansoor</div>
+                            <div data-i18n="testi3Author" class="font-bold text-midnightNavy text-sm">Fatima Al-Mansoor</div>
                             <div data-i18n="testi3Loc" class="text-xs text-slate-500">Dubai, UAE</div>
                         </div>
                     </div>
@@ -699,20 +799,22 @@
             <div class="max-w-3xl mx-auto">
                 <div class="text-center mb-10 space-y-3">
                     <span data-i18n="faqEyebrow" class="inline-block px-4 py-1 rounded-full bg-antiqueGold/20 text-antiqueGoldDark text-xs font-bold uppercase tracking-widest">Have Questions?</span>
-                    <h2 data-i18n="faqHeading" class="heading-font text-3xl sm:text-4xl font-bold text-midnightTeal">Frequently Asked Questions</h2>
+                    <h2 data-i18n="faqHeading" class="heading-font text-3xl sm:text-4xl font-bold text-midnightNavy">Frequently Asked Questions</h2>
                 </div>
                 <div id="faqContainer" class="space-y-4"></div>
             </div>
         </div>
     </section>
 
-    <!-- PROFESSIONAL FOOTER -->
-    <footer class="bg-midnightTeal text-ivoryWarm/85 border-t-2 border-antiqueGold/40 pt-16 pb-10">
+    <!-- ===================================================================== -->
+    <!-- PROFESSIONAL FOOTER (NAVY & GOLD)                                    -->
+    <!-- ===================================================================== -->
+    <footer class="bg-midnightNavy text-ivoryWarm/85 border-t-2 border-antiqueGold/40 pt-16 pb-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
                 <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-xl bg-emeraldDeep border border-antiqueGold flex items-center justify-center text-antiqueGold"><i class="fa-solid fa-book-quran"></i></div>
+                        <div class="w-10 h-10 rounded-xl bg-navyDeep border border-antiqueGold flex items-center justify-center text-antiqueGold"><i class="fa-solid fa-book-quran"></i></div>
                         <span data-i18n="brandName" class="brand-font text-lg font-bold text-white">Al Samad Online Quran Academy</span>
                     </div>
                     <p data-i18n="footerDesc" class="text-sm text-ivoryWarm/75 leading-relaxed">
@@ -729,11 +831,11 @@
                 <div>
                     <h4 data-i18n="footerLinksTitle" class="text-antiqueGold font-bold uppercase tracking-wider text-xs mb-4">Quick Navigation</h4>
                     <ul class="space-y-2.5 text-sm">
-                        <li><a href="#home" data-i18n="navHome" class="hover:text-antiqueGold transition-colors">Home</a></li>
-                        <li><a href="#courses" data-i18n="navCourses" class="hover:text-antiqueGold transition-colors">Courses</a></li>
-                        <li><a href="#live-classroom" class="hover:text-antiqueGold transition-colors">Zoom & MS Teams Classes</a></li>
-                        <li><a href="#teachers-section" class="hover:text-antiqueGold transition-colors">Teachers & Media</a></li>
-                        <li><a href="#demo-booking" data-i18n="navFreeDemo" class="hover:text-antiqueGold transition-colors">Free Demo</a></li>
+                        <li><a href="#home" onclick="switchPageView('home')" data-i18n="navHome" class="hover:text-antiqueGold transition-colors">Home</a></li>
+                        <li><a href="#courses" onclick="switchPageView('courses')" data-i18n="navCourses" class="hover:text-antiqueGold transition-colors">Courses</a></li>
+                        <li><a href="#books-gallery" onclick="switchPageView('books')" class="hover:text-antiqueGold transition-colors">Quran Pak &amp; Books</a></li>
+                        <li><a href="#teachers-section" onclick="switchPageView('teachers')" class="hover:text-antiqueGold transition-colors">Teachers &amp; Media</a></li>
+                        <li><a href="#demo-booking" onclick="switchPageView('demo')" data-i18n="navFreeDemo" class="hover:text-antiqueGold transition-colors">Free Demo</a></li>
                     </ul>
                 </div>
 
@@ -747,7 +849,7 @@
                     <a href="https://wa.me/923241745886" target="_blank" rel="noopener" class="flex items-center gap-2.5 text-sm hover:text-antiqueGold transition-colors"><i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i><span dir="ltr">+92 324 1745886</span></a>
                     <a href="https://wa.me/923160476714" target="_blank" rel="noopener" class="flex items-center gap-2.5 text-sm hover:text-antiqueGold transition-colors"><i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i><span dir="ltr">+92 316 0476714</span></a>
                     <div class="pt-3">
-                        <button onclick="openDemoModal()" class="px-4 py-2.5 rounded-xl bg-antiqueGold text-midnightTeal text-xs font-bold hover:bg-amber-400 transition-colors">
+                        <button type="button" onclick="openDemoModal()" class="px-4 py-2.5 rounded-xl bg-antiqueGold text-midnightNavy text-xs font-bold hover:bg-amber-300 transition-colors">
                             <span data-i18n="btnBookDemo">Book Free Demo Class</span>
                         </button>
                     </div>
@@ -756,7 +858,7 @@
 
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivoryWarm/60">
                 <p>© <span id="currentYear"></span> <span data-i18n="brandName">Al Samad Online Quran Academy</span>. <span data-i18n="rightsReserved">All rights reserved.</span></p>
-                <p data-i18n="globalServe">Serving Students in USA, UK, Canada, Europe, Australia, UAE & Worldwide</p>
+                <p data-i18n="globalServe">Serving Students in USA, UK, Canada, Europe, Australia, UAE &amp; Worldwide</p>
             </div>
         </div>
     </footer>
@@ -764,10 +866,10 @@
     <!-- FLOATING WHATSAPP WIDGET -->
     <div class="fixed bottom-5 end-5 z-50">
         <div id="floatingWaMenu" class="hidden mb-3 w-72 rounded-2xl bg-white border border-antiqueGold shadow-2xl overflow-hidden">
-            <div class="bg-emeraldDeep text-white p-4">
+            <div class="bg-navyDeep text-white p-4">
                 <div class="flex items-center justify-between">
                     <span data-i18n="waWidgetHeader" class="font-bold text-sm">Chat with Admissions</span>
-                    <button onclick="toggleFloatingWa()" class="text-white/80 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+                    <button type="button" onclick="toggleFloatingWa()" class="text-white/80 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
                 </div>
                 <p data-i18n="waWidgetSub" class="text-xs text-ivoryWarm/80 mt-1">Select a WhatsApp line below:</p>
             </div>
@@ -776,48 +878,51 @@
                     <i class="fa-brands fa-whatsapp text-emerald-600 text-2xl"></i>
                     <div>
                         <span data-i18n="admissionDesk1" class="block text-[11px] text-slate-500 font-semibold">Admissions Desk I</span>
-                        <span class="text-sm font-bold text-midnightTeal" dir="ltr">+92 324 1745886</span>
+                        <span class="text-sm font-bold text-midnightNavy" dir="ltr">+92 324 1745886</span>
                     </div>
                 </a>
                 <a href="https://wa.me/923160476714?text=Assalam-o-Alaikum%20Al%20Samad%20Online%20Quran%20Academy!" target="_blank" rel="noopener" class="flex items-center gap-3 p-2.5 rounded-xl bg-white hover:bg-emerald-50 border border-slate-200 transition-colors">
                     <i class="fa-brands fa-whatsapp text-emerald-600 text-2xl"></i>
                     <div>
                         <span data-i18n="admissionDesk2" class="block text-[11px] text-slate-500 font-semibold">Admissions Desk II</span>
-                        <span class="text-sm font-bold text-midnightTeal" dir="ltr">+92 316 0476714</span>
+                        <span class="text-sm font-bold text-midnightNavy" dir="ltr">+92 316 0476714</span>
                     </div>
                 </a>
             </div>
         </div>
 
-        <button onclick="toggleFloatingWa()" aria-label="Chat on WhatsApp" class="ms-auto flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl border-2 border-white transition-transform hover:scale-105">
+        <button type="button" onclick="toggleFloatingWa()" aria-label="Chat on WhatsApp" class="ms-auto flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl border-2 border-white transition-transform hover:scale-105">
             <i class="fa-brands fa-whatsapp text-2xl"></i>
             <span data-i18n="btnChatWhatsapp" class="font-bold text-sm hidden sm:inline">Chat on WhatsApp</span>
         </button>
     </div>
 
-    <!-- MODAL 1: COURSE SYLLABUS -->
-    <div id="syllabusModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnightTeal/75 backdrop-blur-sm">
+    <!-- MODAL 1: COURSE SYLLABUS & BOOK PREVIEW -->
+    <div id="syllabusModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnightNavy/75 backdrop-blur-sm">
         <div class="bg-ivoryWarm rounded-3xl max-w-2xl w-full border-2 border-antiqueGold shadow-2xl overflow-hidden">
-            <div class="bg-gradient-to-r from-midnightTeal to-emeraldDeep text-white p-6 flex items-start justify-between gap-4">
+            <div class="bg-gradient-to-r from-midnightNavy to-navyDeep text-white p-6 flex items-start justify-between gap-4">
                 <div>
-                    <span data-i18n="syllabusBadge" class="inline-block px-3 py-0.5 rounded-full bg-antiqueGold/20 text-antiqueGold text-xs font-bold uppercase tracking-wider mb-2">Course Syllabus & Overview</span>
+                    <span data-i18n="syllabusBadge" class="inline-block px-3 py-0.5 rounded-full bg-antiqueGold/20 text-antiqueGold text-xs font-bold uppercase tracking-wider mb-2">Course Syllabus &amp; Overview</span>
                     <h3 id="modalCourseTitle" class="heading-font text-2xl sm:text-3xl font-bold text-white"></h3>
                 </div>
-                <button onclick="closeSyllabusModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"><i class="fa-solid fa-xmark"></i></button>
+                <button type="button" onclick="closeSyllabusModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"><i class="fa-solid fa-xmark"></i></button>
             </div>
             <div class="p-6 sm:p-8 space-y-5 max-h-[75vh] overflow-y-auto">
-                <p id="modalCourseDesc" class="text-slate-700 text-base leading-relaxed"></p>
+                <div class="flex flex-col sm:flex-row gap-5 items-center bg-white rounded-2xl p-4 border border-antiqueGold/30">
+                    <img id="modalCourseBookImg" alt="Course Book Cover" class="w-32 h-40 object-cover rounded-xl border border-antiqueGold/40 shrink-0 shadow">
+                    <p id="modalCourseDesc" class="text-slate-700 text-sm sm:text-base leading-relaxed"></p>
+                </div>
                 <div class="bg-white rounded-2xl p-5 border border-antiqueGold/30">
-                    <h4 data-i18n="syllabusHighlightsTitle" class="font-bold text-midnightTeal text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
+                    <h4 data-i18n="syllabusHighlightsTitle" class="font-bold text-midnightNavy text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
                         <i class="fa-solid fa-list-check text-antiqueGoldDark"></i><span>Key Learning Modules</span>
                     </h4>
                     <ul id="modalCourseModules" class="space-y-2.5 text-sm text-slate-700"></ul>
                 </div>
                 <div class="pt-2 flex flex-col sm:flex-row gap-3">
-                    <button id="modalEnrollBtn" class="flex-1 py-3.5 px-6 rounded-xl bg-emeraldDeep hover:bg-midnightTeal text-white border border-antiqueGold font-bold text-sm flex items-center justify-center gap-2 shadow-md">
+                    <button id="modalEnrollBtn" type="button" class="flex-1 py-3.5 px-6 rounded-xl bg-navyDeep hover:bg-midnightNavy text-white border border-antiqueGold font-bold text-sm flex items-center justify-center gap-2 shadow-md">
                         <i class="fa-solid fa-calendar-check text-antiqueGold"></i><span data-i18n="btnEnrollDemo">Enroll / Book Free Demo</span>
                     </button>
-                    <button onclick="closeSyllabusModal()" class="py-3.5 px-6 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold text-sm">
+                    <button type="button" onclick="closeSyllabusModal()" class="py-3.5 px-6 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold text-sm">
                         <span data-i18n="btnClose">Close</span>
                     </button>
                 </div>
@@ -826,72 +931,72 @@
     </div>
 
     <!-- MODAL 2: FREE DEMO BOOKING -->
-    <div id="demoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnightTeal/75 backdrop-blur-sm">
+    <div id="demoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnightNavy/75 backdrop-blur-sm">
         <div class="bg-ivoryWarm rounded-3xl max-w-xl w-full border-2 border-antiqueGold shadow-2xl overflow-hidden">
-            <div class="bg-gradient-to-r from-midnightTeal to-emeraldDeep text-white p-6 flex items-center justify-between">
+            <div class="bg-gradient-to-r from-midnightNavy to-navyDeep text-white p-6 flex items-center justify-between">
                 <div>
                     <span data-i18n="heroBadge" class="text-xs font-bold uppercase tracking-wider text-antiqueGold block">Free Demo Class Available!</span>
                     <h3 data-i18n="btnBookDemo" class="heading-font text-2xl font-bold text-white">Book Free Demo Class</h3>
                 </div>
-                <button onclick="closeDemoModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"><i class="fa-solid fa-xmark"></i></button>
+                <button type="button" onclick="closeDemoModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"><i class="fa-solid fa-xmark"></i></button>
             </div>
             <div class="p-6 max-h-[80vh] overflow-y-auto">
                 <form id="modalBookingForm" onsubmit="handleBookingSubmit(event, 'modal')" class="space-y-4">
                     <div>
-                        <label for="modalName" data-i18n="labelStudentName" class="block text-xs font-bold text-midnightTeal mb-1">Student Name *</label>
-                        <input type="text" id="modalName" required data-i18n-placeholder="phStudentName" placeholder="Enter student's full name" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                        <label for="modalName" data-i18n="labelStudentName" class="block text-xs font-bold text-midnightNavy mb-1">Student Name *</label>
+                        <input type="text" id="modalName" required data-i18n-placeholder="phStudentName" placeholder="Enter student's full name" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="modalAge" data-i18n="labelAgeGroup" class="block text-xs font-bold text-midnightTeal mb-1">Age Group *</label>
-                            <select id="modalAge" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                            <label for="modalAge" data-i18n="labelAgeGroup" class="block text-xs font-bold text-midnightNavy mb-1">Age Group *</label>
+                            <select id="modalAge" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                 <option value="Kid" data-i18n="optKid">Kid (4 - 15 Years)</option>
                                 <option value="Adult" data-i18n="optAdult">Adult (16+ Years)</option>
                             </select>
                         </div>
                         <div>
-                            <label for="modalTeacher" data-i18n="labelTeacher" class="block text-xs font-bold text-midnightTeal mb-1">Preferred Teacher *</label>
-                            <select id="modalTeacher" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                            <label for="modalTeacher" data-i18n="labelTeacher" class="block text-xs font-bold text-midnightNavy mb-1">Preferred Teacher *</label>
+                            <select id="modalTeacher" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                                 <option value="Male Teacher" data-i18n="optMale">Male Teacher</option>
                                 <option value="Female Teacher" data-i18n="optFemale">Female Teacher</option>
                             </select>
                         </div>
                     </div>
                     <div>
-                        <label for="modalCourse" data-i18n="labelCourse" class="block text-xs font-bold text-midnightTeal mb-1">Select Course *</label>
-                        <select id="modalCourse" required class="course-select-dropdown w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm"></select>
+                        <label for="modalCourse" data-i18n="labelCourse" class="block text-xs font-bold text-midnightNavy mb-1">Select Course *</label>
+                        <select id="modalCourse" required class="course-select-dropdown w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm"></select>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="modalCountry" data-i18n="labelCountry" class="block text-xs font-bold text-midnightTeal mb-1">Country / Timezone *</label>
-                            <input type="text" id="modalCountry" required data-i18n-placeholder="phCountry" placeholder="e.g., UK, USA, Canada, UAE" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                            <label for="modalCountry" data-i18n="labelCountry" class="block text-xs font-bold text-midnightNavy mb-1">Country / Timezone *</label>
+                            <input type="text" id="modalCountry" required data-i18n-placeholder="phCountry" placeholder="e.g., UK, USA, Canada, UAE" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                         </div>
                         <div>
-                            <label for="modalWhatsapp" data-i18n="labelWhatsapp" class="block text-xs font-bold text-midnightTeal mb-1">Your WhatsApp Number *</label>
-                            <input type="tel" id="modalWhatsapp" required dir="ltr" placeholder="+44 7700 900077" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-emeraldDeep outline-none text-sm">
+                            <label for="modalWhatsapp" data-i18n="labelWhatsapp" class="block text-xs font-bold text-midnightNavy mb-1">Your WhatsApp Number *</label>
+                            <input type="tel" id="modalWhatsapp" required dir="ltr" placeholder="+44 7700 900077" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-navyDeep outline-none text-sm">
                         </div>
                     </div>
                     <div>
-                        <label data-i18n="labelCoordinator" class="block text-xs font-bold text-midnightTeal mb-1.5">Send Request To Academy WhatsApp:</label>
+                        <label data-i18n="labelCoordinator" class="block text-xs font-bold text-midnightNavy mb-1.5">Send Request To Academy WhatsApp:</label>
                         <div class="grid grid-cols-2 gap-2.5">
                             <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-300 cursor-pointer">
-                                <input type="radio" name="modalDestPhone" value="923241745886" checked class="accent-emeraldDeep">
-                                <span class="text-xs font-bold text-midnightTeal" dir="ltr">+92 324 1745886</span>
+                                <input type="radio" name="modalDestPhone" value="923241745886" checked class="accent-navyDeep">
+                                <span class="text-xs font-bold text-midnightNavy" dir="ltr">+92 324 1745886</span>
                             </label>
                             <label class="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-slate-300 cursor-pointer">
-                                <input type="radio" name="modalDestPhone" value="923160476714" class="accent-emeraldDeep">
-                                <span class="text-xs font-bold text-midnightTeal" dir="ltr">+92 316 0476714</span>
+                                <input type="radio" name="modalDestPhone" value="923160476714" class="accent-navyDeep">
+                                <span class="text-xs font-bold text-midnightNavy" dir="ltr">+92 316 0476714</span>
                             </label>
                         </div>
                     </div>
-                    <button type="submit" class="w-full py-3.5 rounded-xl bg-emeraldDeep hover:bg-midnightTeal text-white border border-antiqueGold font-bold text-sm shadow-lg flex items-center justify-center gap-2">
-                        <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i><span data-i18n="btnSubmitDemo">Confirm & Open WhatsApp</span>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-navyDeep hover:bg-midnightNavy text-white border border-antiqueGold font-bold text-sm shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i><span data-i18n="btnSubmitDemo">Confirm &amp; Open WhatsApp</span>
                     </button>
                 </form>
                 <div id="modalSuccessBox" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-950 space-y-2">
-                    <div class="flex items-center gap-2 font-bold text-emeraldDeep text-sm"><i class="fa-solid fa-circle-check"></i><span data-i18n="confirmTitle">Demo Request Prepared!</span></div>
+                    <div class="flex items-center gap-2 font-bold text-emerald-900 text-sm"><i class="fa-solid fa-circle-check"></i><span data-i18n="confirmTitle">Demo Request Prepared!</span></div>
                     <p data-i18n="confirmMsg" class="text-xs">Your free demo details have been formatted for WhatsApp. If WhatsApp did not open automatically, click below:</p>
-                    <a id="modalFallbackLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-emeraldDeep text-white text-xs font-bold">
+                    <a id="modalFallbackLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-navyDeep text-white text-xs font-bold">
                         <i class="fa-brands fa-whatsapp"></i><span data-i18n="openWhatsappAgain">Open WhatsApp Chat</span>
                     </a>
                 </div>
@@ -899,8 +1004,164 @@
         </div>
     </div>
 
-    <!-- MULTI-LANGUAGE DICTIONARY & UI SCRIPTS -->
+    <!-- ===================================================================== -->
+    <!-- BOOK & QURAN PAK ARTWORK GENERATOR, MULTI-LANGUAGE & UI SCRIPTS       -->
+    <!-- ===================================================================== -->
     <script>
+        /**
+         * Generates clean SVG data-URI artwork for Quran Pak & Course Books
+         * so every book cover and Quran Pak showcase renders crisply offline/online.
+         */
+        function makeBookCoverSVG({ title, subtitle, arabic, spineColor = '#061326', coverBg = '#0B1F3A', accent = '#C89D3C' }) {
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+                    <defs>
+                        <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="${coverBg}"/>
+                            <stop offset="100%" stop-color="${spineColor}"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="480" height="600" rx="20" fill="url(#bgGrad)"/>
+                    <rect x="0" y="0" width="38" height="600" rx="16" fill="${spineColor}"/>
+                    <line x1="38" y1="0" x2="38" y2="600" stroke="${accent}" stroke-width="2" stroke-opacity="0.6"/>
+                    <rect x="64" y="34" width="384" height="532" rx="14" fill="none" stroke="${accent}" stroke-width="2.5" stroke-opacity="0.75"/>
+                    <rect x="76" y="46" width="360" height="508" rx="10" fill="none" stroke="${accent}" stroke-width="1" stroke-opacity="0.4"/>
+                    <polygon points="256,95 276,125 256,155 236,125" fill="none" stroke="${accent}" stroke-width="2"/>
+                    <circle cx="256" cy="125" r="9" fill="${accent}" fill-opacity="0.35"/>
+                    <text x="256" y="218" text-anchor="middle" fill="${accent}" font-family="Amiri, serif" font-size="38">${arabic}</text>
+                    <text x="256" y="305" text-anchor="middle" fill="#FAF7F0" font-family="Cormorant Garamond, Georgia, serif" font-size="34" font-weight="700">${title}</text>
+                    <line x1="150" y1="335" x2="362" y2="335" stroke="${accent}" stroke-width="1.5" stroke-opacity="0.7"/>
+                    <text x="256" y="380" text-anchor="middle" fill="#DFBE6B" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="600">${subtitle}</text>
+                    <text x="256" y="515" text-anchor="middle" fill="#FAF7F0" fill-opacity="0.75" font-family="Cinzel, serif" font-size="13" letter-spacing="3">AL SAMAD ACADEMY</text>
+                </svg>
+            `.trim();
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        function makeHeroQuranBannerSVG() {
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+                    <defs>
+                        <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#061326"/>
+                            <stop offset="50%" stop-color="#142D4C"/>
+                            <stop offset="100%" stop-color="#061326"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="800" height="420" rx="24" fill="url(#heroBg)"/>
+                    <rect x="24" y="24" width="752" height="372" rx="18" fill="none" stroke="#C89D3C" stroke-width="2" stroke-opacity="0.65"/>
+                    <path d="M400 75 L428 115 L400 155 L372 115 Z" fill="none" stroke="#C89D3C" stroke-width="2.2"/>
+                    <circle cx="400" cy="115" r="12" fill="#C89D3C" fill-opacity="0.3"/>
+                    <text x="400" y="218" text-anchor="middle" fill="#DFBE6B" font-family="Amiri, serif" font-size="52">الْقُرْآنُ الْكَرِيم</text>
+                    <text x="400" y="272" text-anchor="middle" fill="#FAF7F0" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="700">The Noble Quran Pak • Tajweed &amp; Hifz Edition</text>
+                    <text x="400" y="316" text-anchor="middle" fill="#C89D3C" font-family="Plus Jakarta Sans, sans-serif" font-size="14" letter-spacing="2">ONE-ON-ONE LIVE ONLINE QURANIC EDUCATION</text>
+                </svg>
+            `.trim();
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        const BOOK_COVERS = {
+            qaida: makeBookCoverSVG({
+                title: 'Noorani Qaida',
+                subtitle: 'Arabic Letters & Nazra Starter',
+                arabic: 'نوراني قاعدة',
+                coverBg: '#0B1F3A',
+                spineColor: '#061326',
+                accent: '#C89D3C',
+            }),
+            tajweed: makeBookCoverSVG({
+                title: 'Tajweed & Duas',
+                subtitle: 'Makharij & Daily Masnoon Duas',
+                arabic: 'أَحْكَامُ التَّجْوِيد',
+                coverBg: '#142D4C',
+                spineColor: '#08172C',
+                accent: '#DFBE6B',
+            }),
+            translation: makeBookCoverSVG({
+                title: 'Quran Translation',
+                subtitle: 'Urdu & English Tafseer Guide',
+                arabic: 'تَرْجَمَةُ الْقُرْآن',
+                coverBg: '#0E294B',
+                spineColor: '#061326',
+                accent: '#C89D3C',
+            }),
+            islamicStudies: makeBookCoverSVG({
+                title: 'Islamic Studies',
+                subtitle: 'Wudu, Salah, Aqeedah & Adab',
+                arabic: 'التَّرْبِيَةُ الْإِسْلَامِيَّة',
+                coverBg: '#122640',
+                spineColor: '#050F1E',
+                accent: '#C89D3C',
+            }),
+            hadees: makeBookCoverSVG({
+                title: 'Hadees Shareef',
+                subtitle: 'Authentic Sunnah & Wisdom',
+                arabic: 'الْحَدِيثُ الشَّرِيف',
+                coverBg: '#0B1F3A',
+                spineColor: '#040C18',
+                accent: '#DFBE6B',
+            }),
+            hifz: makeBookCoverSVG({
+                title: 'Hifz-ul-Quran',
+                subtitle: 'Sabaq, Sabqi & Manzil Mushaf',
+                arabic: 'حِفْظُ الْقُرْآن',
+                coverBg: '#153154',
+                spineColor: '#061326',
+                accent: '#C89D3C',
+            }),
+            quranPakClassic: makeBookCoverSVG({
+                title: 'Quran Pak (16-Line)',
+                subtitle: 'Huffaz & Nazra Recitation Mushaf',
+                arabic: 'الْقُرْآنُ الْكَرِيم',
+                coverBg: '#0B1F3A',
+                spineColor: '#050E1C',
+                accent: '#C89D3C',
+            }),
+            quranPakTajweed: makeBookCoverSVG({
+                title: 'Color-Coded Quran',
+                subtitle: 'Tajweed Rules Highlighted Mushaf',
+                arabic: 'مُصْحَفُ التَّجْوِيد',
+                coverBg: '#142D4C',
+                spineColor: '#071426',
+                accent: '#DFBE6B',
+            }),
+        };
+
+        const BOOKS_GALLERY_ITEMS = [
+            {
+                id: 'book-quran-16',
+                courseId: 'quran-reading',
+                title: 'Quran Pak — 16-Line Mushaf',
+                category: 'Nazra & Hifz Standard',
+                desc: 'Traditional layout used by Huffaz and recitation students for balanced page memorization and fluency.',
+                img: BOOK_COVERS.quranPakClassic,
+            },
+            {
+                id: 'book-quran-tajweed',
+                courseId: 'tajweed',
+                title: 'Color-Coded Tajweed Quran',
+                category: 'Pronunciation & Rules',
+                desc: 'Highlights Ghunnah, Idgham, Ikhfa, and Qalqalah visually so beginners apply Tajweed effortlessly.',
+                img: BOOK_COVERS.quranPakTajweed,
+            },
+            {
+                id: 'book-qaida',
+                courseId: 'qaida',
+                title: 'Noorani Qaida Primer',
+                category: 'Foundation Book',
+                desc: 'Teaches Arabic alphabets, vowel marks, joining forms, and early reading before starting the Quran Pak.',
+                img: BOOK_COVERS.qaida,
+            },
+            {
+                id: 'book-islamic-hadees',
+                courseId: 'islamic-studies',
+                title: 'Islamic Studies & Hadith Reader',
+                category: 'Salah, Duas & Sunnah',
+                desc: 'Covers practical Wudu and Salah steps, daily Masnoon Duas, and selected Ahadith for young learners.',
+                img: BOOK_COVERS.islamicStudies,
+            },
+        ];
+
         const translations = {
             en: {
                 dir: 'ltr', brandName: 'Al Samad Online Quran Academy', brandTagline: 'Global Quranic Excellence',
@@ -913,14 +1174,14 @@
                 hadithQuote: '"The best among you are those who learn the Quran and teach it." — Sahih al-Bukhari',
                 quickConnectLabel: 'Direct Admissions & WhatsApp Support', admissionDesk1: 'Admissions Desk I', admissionDesk2: 'Admissions Desk II',
                 coursesEyebrow: 'Structured Curriculum', coursesHeading: 'What We Provide',
-                coursesSubheading: 'Comprehensive, step-by-step Islamic and Quranic programs tailored for children, beginners, and adults across the globe.',
-                btnViewSyllabus: 'View Syllabus', btnEnrollDemo: 'Enroll / Free Demo', syllabusBadge: 'Course Syllabus & Overview',
+                coursesSubheading: 'Comprehensive, step-by-step Islamic and Quranic programs with dedicated book guides for children, beginners, and adults across the globe.',
+                btnViewSyllabus: 'View Syllabus', btnEnrollDemo: 'Enroll / Free Demo', syllabusBadge: 'Course Syllabus & Book Guide',
                 syllabusHighlightsTitle: 'Key Learning Modules', btnClose: 'Close',
                 whyEyebrow: 'Academy Excellence', whyHeading: 'Why Choose Al Samad Academy',
                 whySubheading: 'Dedicated mentorship combining traditional Tajweed mastery with modern, supportive online teaching tools.',
                 feat1Title: 'One-to-One Live Online Classes', feat1Desc: 'Personalized individual attention via Zoom, MS Teams, or Google Meet so every student learns at their own pace with immediate teacher feedback.',
                 feat2Title: 'Separate Classes for Kids & Adults', feat2Desc: 'Age-appropriate teaching methodologies—engaging and patient guidance for young learners, and respectful, structured lessons for busy adults.',
-                feat3Title: 'Qualified Male & Female Teachers', feat3Desc: 'Certified, experienced male and female Quran tutors fluent in Tajweed, Qira'at, and multilingual communication for sisters, children, and brothers.',
+                feat3Title: 'Qualified Male & Female Teachers', feat3Desc: 'Certified, experienced male and female Quran tutors fluent in Tajweed, Qira\'at, and multilingual communication for sisters, children, and brothers.',
                 feat4Title: 'Easy, Friendly & Effective Teaching', feat4Desc: 'Encouraging, interactive screen-sharing lessons that build genuine confidence in Makharij (articulation points) and fluency without stress.',
                 feat5Title: 'Flexible 24/7 Global Timings', feat5Desc: 'Schedule morning, evening, or weekend classes around school and work—serving families across the USA, UK, Canada, Europe, Australia, UAE, and worldwide.',
                 demoHeading: 'Start Your Quranic Journey With a Free Trial Class',
@@ -945,12 +1206,12 @@
                 rightsReserved: 'All rights reserved.', globalServe: 'Serving Students in USA, UK, Canada, Europe, Australia, UAE & Worldwide',
                 waWidgetHeader: 'Chat with Admissions', waWidgetSub: 'Select a WhatsApp line below:',
                 courses: [
-                    { id: 'qaida', icon: 'fa-spell-check', title: 'Noorani Qaida & Nazra Quran', shortDesc: 'Master Arabic letters, harakat, joining rules, and smooth sight-reading of the Holy Quran from the very beginning.', modules: ['Recognition & accurate pronunciation of Arabic Alphabet', 'Harakat, Tanween, Madd, Sukoon, and Tashdeed rules', 'Step-by-step transition to fluent Nazra Quran recitation', 'Daily recitation practice with live error correction'] },
-                    { id: 'tajweed', icon: 'fa-microphone-lines', title: 'Quran with Tajweed & Masnoon Duas', shortDesc: 'Beautify your recitation with authentic Tajweed rules (Makharij & Sifaat) alongside essential daily Masnoon supplications.', modules: ['Exact articulation points (Makharij-ul-Huroof)', 'Rules of Noon Sakinah, Meem Sakinah, Qalqalah, Idgham, and Ikhfa', 'Waqf (stopping rules) for melodious recitation', 'Memorization of daily Masnoon Duas and short Surahs'] },
-                    { id: 'translation', icon: 'fa-language', title: 'Translation of Quran & Explanation (Urdu & English)', shortDesc: 'Connect deeply with the divine message through word-by-word translation and clear Tafseer explanation in Urdu & English.', modules: ['Word-for-word and idiomatic Quran translation', 'Context of revelation (Shan-e-Nuzool) and core themes', 'Practical moral and spiritual guidance for everyday life', 'Interactive Q&A sessions to deepen comprehension'] },
-                    { id: 'islamic-studies', icon: 'fa-mosque', title: 'Basics of Islamic Studies', shortDesc: 'Build a strong foundation in Aqeedah, Five Pillars of Islam, Wudu, complete Salah method, and Islamic manners (Adab).', modules: ['The Five Pillars of Islam and Six Articles of Faith', 'Step-by-step practical training in Wudu and Five Daily Prayers', 'Islamic etiquette (Adab), respect for parents, and character building', 'Inspiring stories of the Prophets (Qasas-ul-Anbiya)'] },
-                    { id: 'hadees', icon: 'fa-scroll', title: 'Hadees Shareef (Hadith Studies)', shortDesc: 'Study authentic sayings and Sunnah of Prophet Muhammad ﷺ to nurture prophetic wisdom, ethics, and daily Sunnah habits.', modules: ['Selected authentic Ahadith from Bukhari, Muslim & Riyad-us-Saliheen', 'Understanding the Sunnah in worship and family life', 'Memorization of concise Ahadith with Urdu and English meanings', 'Applying prophetic guidance in modern daily routines'] },
-                    { id: 'hifz', icon: 'fa-award', title: 'Hifz-ul-Quran (Quran Memorization)', shortDesc: 'Structured, disciplined memorization program for selected Surahs, Juz Amma, or complete Hifz with daily Sabaq & Manzil revision.', modules: ['Scientifically paced daily Sabaq memorization technique', 'Sabaqi & Manzil retention tracking system', 'Strict adherence to Tajweed rules throughout memorization', 'Flexible tracks: Juz Amma, Selected Surahs, or Full Quran Hifz'] }
+                    { id: 'qaida', bookImg: BOOK_COVERS.qaida, title: 'Noorani Qaida & Nazra Quran', shortDesc: 'Master Arabic letters, harakat, joining rules, and smooth sight-reading of the Holy Quran from the very beginning.', modules: ['Recognition & accurate pronunciation of Arabic Alphabet', 'Harakat, Tanween, Madd, Sukoon, and Tashdeed rules', 'Step-by-step transition to fluent Nazra Quran recitation', 'Daily recitation practice with live error correction'] },
+                    { id: 'tajweed', bookImg: BOOK_COVERS.tajweed, title: 'Quran with Tajweed & Masnoon Duas', shortDesc: 'Beautify your recitation with authentic Tajweed rules (Makharij & Sifaat) alongside essential daily Masnoon supplications.', modules: ['Exact articulation points (Makharij-ul-Huroof)', 'Rules of Noon Sakinah, Meem Sakinah, Qalqalah, Idgham, and Ikhfa', 'Waqf (stopping rules) for melodious recitation', 'Memorization of daily Masnoon Duas and short Surahs'] },
+                    { id: 'translation', bookImg: BOOK_COVERS.translation, title: 'Translation of Quran & Explanation (Urdu & English)', shortDesc: 'Connect deeply with the divine message through word-by-word translation and clear Tafseer explanation in Urdu & English.', modules: ['Word-for-word and idiomatic Quran translation', 'Context of revelation (Shan-e-Nuzool) and core themes', 'Practical moral and spiritual guidance for everyday life', 'Interactive Q&A sessions to deepen comprehension'] },
+                    { id: 'islamic-studies', bookImg: BOOK_COVERS.islamicStudies, title: 'Basics of Islamic Studies', shortDesc: 'Build a strong foundation in Aqeedah, Five Pillars of Islam, Wudu, complete Salah method, and Islamic manners (Adab).', modules: ['The Five Pillars of Islam and Six Articles of Faith', 'Step-by-step practical training in Wudu and Five Daily Prayers', 'Islamic etiquette (Adab), respect for parents, and character building', 'Inspiring stories of the Prophets (Qasas-ul-Anbiya)'] },
+                    { id: 'hadees', bookImg: BOOK_COVERS.hadees, title: 'Hadees Shareef (Hadith Studies)', shortDesc: 'Study authentic sayings and Sunnah of Prophet Muhammad ﷺ to nurture prophetic wisdom, ethics, and daily Sunnah habits.', modules: ['Selected authentic Ahadith from Bukhari, Muslim & Riyad-us-Saliheen', 'Understanding the Sunnah in worship and family life', 'Memorization of concise Ahadith with Urdu and English meanings', 'Applying prophetic guidance in modern daily routines'] },
+                    { id: 'hifz', bookImg: BOOK_COVERS.hifz, title: 'Hifz-ul-Quran (Quran Memorization)', shortDesc: 'Structured, disciplined memorization program for selected Surahs, Juz Amma, or complete Hifz with daily Sabaq & Manzil revision.', modules: ['Scientifically paced daily Sabaq memorization technique', 'Sabaqi & Manzil retention tracking system', 'Strict adherence to Tajweed rules throughout memorization', 'Flexible tracks: Juz Amma, Selected Surahs, or Full Quran Hifz'] }
                 ],
                 faqs: [
                     { q: 'How do the one-to-one online Quran classes work?', a: 'Classes are conducted live one-on-one via Zoom, MS Teams, or Google Meet with screen sharing. Your dedicated teacher listens to your recitation in real time and guides you step by step.' },
@@ -971,7 +1232,7 @@
                 quickConnectLabel: 'براہِ راست داخلہ اور واٹس ایپ سپورٹ', admissionDesk1: 'ایڈمیشن ڈیسک اول', admissionDesk2: 'ایڈمیشن ڈیسک دوم',
                 coursesEyebrow: 'منظم نصاب', coursesHeading: 'ہماری خدمات اور کورسز',
                 coursesSubheading: 'دنیا بھر کے بچوں، مبتدیوں اور بڑوں کے لیے جامع اور مرحلہ وار قرآنی و اسلامی کورسز۔',
-                btnViewSyllabus: 'نصاب دیکھیں', btnEnrollDemo: 'داخلہ / فری ڈیمو', syllabusBadge: 'کورس کا نصاب اور تفصیل',
+                btnViewSyllabus: 'نصاب دیکھیں', btnEnrollDemo: 'داخلہ / فری ڈیمو', syllabusBadge: 'کورس کا نصاب اور کتاب',
                 syllabusHighlightsTitle: 'اہم تعلیمی مراحل', btnClose: 'بند کریں',
                 whyEyebrow: 'اکیڈمی کا امتیاز', whyHeading: 'الصمد اکیڈمی ہی کیوں؟',
                 whySubheading: 'روایتی تجوید کی مہارت اور جدید آن لائن تدریسی سہولیات کا بہترین امتزاج۔',
@@ -1002,12 +1263,12 @@
                 rightsReserved: 'جملہ حقوق محفوظ ہیں۔', globalServe: 'امریکہ، برطانیہ، کینیڈا، یورپ، آسٹریلیا، یو اے ای اور دنیا بھر میں خدمات',
                 waWidgetHeader: 'ایڈمیشن ٹیم سے بات کریں', waWidgetSub: 'نیچے واٹس ایپ نمبر منتخب کریں:',
                 courses: [
-                    { id: 'qaida', icon: 'fa-spell-check', title: 'نورانی قاعدہ اور ناظرہ قرآن', shortDesc: 'حروفِ تہجی، حرکات، جوڑ توڑ کے اصول اور ابتدائی سطح سے روانی کے ساتھ ناظرہ قرآن مجید پڑھنا سیکھیں۔', modules: ['عربی حروفِ تہجی کی پہچان اور درست تلفظ', 'حرکات، تنوین، مد، سکون اور تشدید کے بنیادی قواعد', 'الفاظ جوڑنے سے لے کر رواں ناظرہ قرآن تک مرحلہ وار تربیت', 'روزانہ تلاوت کی مشق اور فوری اصلاح'] },
-                    { id: 'tajweed', icon: 'fa-microphone-lines', title: 'قرآن مع تجوید اور مسنون دعائیں', shortDesc: 'صحیح مخارج و صفات کے ساتھ خوبصورت تلاوت اور روزمرہ کی ضروری مسنون دعائیں سیکھیں۔', modules: ['حروف کے درست مخارج اور صفات کی عملی مشق', 'نون ساکن، میم ساکن، قلقلہ، ادغام اور اخفاء کے قواعد', 'تلاوت میں وقف (ٹھہرنے) کے درست اصول', 'نماز اور روزمرہ زندگی کی مسنون دعائیں اور مختصر سورتیں'] },
-                    { id: 'translation', icon: 'fa-language', title: 'ترجمہ قرآن و تفسیر (اردو اور انگریزی)', shortDesc: 'اردو اور انگریزی زبان میں لفظی و بامحاورہ ترجمہ اور آسان تشریح کے ذریعے کلامِ الٰہی کو سمجھیں۔', modules: ['اردو اور انگریزی میں لفظ بہ لفظ اور بامحاورہ ترجمہ', 'سورتوں کا شانِ نزول اور بنیادی پیغام', 'روزمرہ زندگی کے لیے اخلاقی اور روحانی رہنمائی', 'فہمِ قرآن کے لیے سوال و جواب کی نشستیں'] },
-                    { id: 'islamic-studies', icon: 'fa-mosque', title: 'بنیادی اسلامی تعلیمات', shortDesc: 'عقائد، ارکانِ اسلام، وضو، مکمل طریقہ نماز اور اسلامی آداب کی مضبوط بنیاد فراہم کرنے والا کورس۔', modules: ['ارکانِ اسلام اور ایمانیات کی بنیادی تعلیم', 'وضو اور پانچ وقت کی نماز کا عملی طریقہ', 'اسلامی آداب، والدین کا احترام اور کردار سازی', 'انبیاء کرام علیہم السلام کے سبق آموز واقعات'] },
-                    { id: 'hadees', icon: 'fa-scroll', title: 'حدیثِ شریف (مطالعہ حدیث)', shortDesc: 'نبی کریم ﷺ کی مستند احادیث اور سنتِ مبارکہ کا مطالعہ تاکہ زندگی سنت کے مطابق ڈھل سکے۔', modules: ['صحیح بخاری، صحیح مسلم اور ریاض الصالحین سے منتخب احادیث', 'عبادات، خاندانی اور سماجی زندگی میں سنتِ نبوی ﷺ', 'مختصر احادیث کا حفظ مع اردو و انگریزی ترجمہ', 'روزمرہ معمولات میں نبوی تعلیمات پر عمل درآمد'] },
-                    { id: 'hifz', icon: 'fa-award', title: 'حفظ القرآن (قرآن حفظ کورس)', shortDesc: 'منتخب سورتوں، عمّ پارہ یا مکمل قرآن مجید کے حفظ کے لیے سبق، سبقی اور منزل کے منظم نظام کے ساتھ کلاسز۔', modules: ['روزانہ نیا سبق یاد کرنے کا آسان اور مؤثر طریقہ', 'سبقی اور منزل کی دہرائی کا باقاعدہ نظام', 'حفظ کے دوران تجوید کے قواعد کی مکمل پابندی', 'عمّ پارہ، منتخب سورتیں یا مکمل حفظِ قرآن کے اختیارات'] }
+                    { id: 'qaida', bookImg: BOOK_COVERS.qaida, title: 'نورانی قاعدہ اور ناظرہ قرآن', shortDesc: 'حروفِ تہجی، حرکات، جوڑ توڑ کے اصول اور ابتدائی سطح سے روانی کے ساتھ ناظرہ قرآن مجید پڑھنا سیکھیں۔', modules: ['عربی حروفِ تہجی کی پہچان اور درست تلفظ', 'حرکات، تنوین، مد، سکون اور تشدید کے بنیادی قواعد', 'الفاظ جوڑنے سے لے کر رواں ناظرہ قرآن تک مرحلہ وار تربیت', 'روزانہ تلاوت کی مشق اور فوری اصلاح'] },
+                    { id: 'tajweed', bookImg: BOOK_COVERS.tajweed, title: 'قرآن مع تجوید اور مسنون دعائیں', shortDesc: 'صحیح مخارج و صفات کے ساتھ خوبصورت تلاوت اور روزمرہ کی ضروری مسنون دعائیں سیکھیں۔', modules: ['حروف کے درست مخارج اور صفات کی عملی مشق', 'نون ساکن، میم ساکن، قلقلہ، ادغام اور اخفاء کے قواعد', 'تلاوت میں وقف (ٹھہرنے) کے درست اصول', 'نماز اور روزمرہ زندگی کی مسنون دعائیں اور مختصر سورتیں'] },
+                    { id: 'translation', bookImg: BOOK_COVERS.translation, title: 'ترجمہ قرآن و تفسیر (اردو اور انگریزی)', shortDesc: 'اردو اور انگریزی زبان میں لفظی و بامحاورہ ترجمہ اور آسان تشریح کے ذریعے کلامِ الٰہی کو سمجھیں۔', modules: ['اردو اور انگریزی میں لفظ بہ لفظ اور بامحاورہ ترجمہ', 'سورتوں کا شانِ نزول اور بنیادی پیغام', 'روزمرہ زندگی کے لیے اخلاقی اور روحانی رہنمائی', 'فہمِ قرآن کے لیے سوال و جواب کی نشستیں'] },
+                    { id: 'islamic-studies', bookImg: BOOK_COVERS.islamicStudies, title: 'بنیادی اسلامی تعلیمات', shortDesc: 'عقائد، ارکانِ اسلام، وضو، مکمل طریقہ نماز اور اسلامی آداب کی مضبوط بنیاد فراہم کرنے والا کورس۔', modules: ['ارکانِ اسلام اور ایمانیات کی بنیادی تعلیم', 'وضو اور پانچ وقت کی نماز کا عملی طریقہ', 'اسلامی آداب، والدین کا احترام اور کردار سازی', 'انبیاء کرام علیہم السلام کے سبق آموز واقعات'] },
+                    { id: 'hadees', bookImg: BOOK_COVERS.hadees, title: 'حدیثِ شریف (مطالعہ حدیث)', shortDesc: 'نبی کریم ﷺ کی مستند احادیث اور سنتِ مبارکہ کا مطالعہ تاکہ زندگی سنت کے مطابق ڈھل سکے۔', modules: ['صحیح بخاری، صحیح مسلم اور ریاض الصالحین سے منتخب احادیث', 'عبادات، خاندانی اور سماجی زندگی میں سنتِ نبوی ﷺ', 'مختصر احادیث کا حفظ مع اردو و انگریزی ترجمہ', 'روزمرہ معمولات میں نبوی تعلیمات پر عمل درآمد'] },
+                    { id: 'hifz', bookImg: BOOK_COVERS.hifz, title: 'حفظ القرآن (قرآن حفظ کورس)', shortDesc: 'منتخب سورتوں، عمّ پارہ یا مکمل قرآن مجید کے حفظ کے لیے سبق، سبقی اور منزل کے منظم نظام کے ساتھ کلاسز۔', modules: ['روزانہ نیا سبق یاد کرنے کا آسان اور مؤثر طریقہ', 'سبقی اور منزل کی دہرائی کا باقاعدہ نظام', 'حفظ کے دوران تجوید کے قواعد کی مکمل پابندی', 'عمّ پارہ، منتخب سورتیں یا مکمل حفظِ قرآن کے اختیارات'] }
                 ],
                 faqs: [
                     { q: 'ون ٹو ون آن لائن قرآن کلاسز کیسے ہوتی ہیں؟', a: 'کلاسز زوم، مائیکروسافٹ ٹیمز یا گوگل میٹ پر اسکرین شیئرنگ کے ساتھ لائیو ہوتی ہیں۔ استاد براہِ راست آپ کی تلاوت سنتے ہیں اور فوری اصلاح کرتے ہیں۔' },
@@ -1026,8 +1287,80 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('currentYear').textContent = new Date().getFullYear();
+            const heroArt = document.getElementById('heroQuranPakArt');
+            if (heroArt) heroArt.src = makeHeroQuranBannerSVG();
+            renderBooksShowcase();
             setLanguage('en');
         });
+
+        /**
+         * Supports switching focused page views or showing all sections together.
+         */
+        function switchPageView(viewKey) {
+            const sections = document.querySelectorAll('.page-section');
+            const navLinks = document.querySelectorAll('.nav-page-link');
+
+            navLinks.forEach(link => {
+                link.classList.toggle('active-page', link.getAttribute('data-page') === viewKey);
+            });
+
+            if (!viewKey || viewKey === 'all') {
+                sections.forEach(sec => sec.classList.remove('hidden'));
+                return;
+            }
+
+            const map = {
+                home: ['home', 'live-classroom'],
+                courses: ['courses'],
+                books: ['books-gallery'],
+                teachers: ['teachers-section'],
+                why: ['why-us', 'faq'],
+                demo: ['demo-booking'],
+            };
+
+            const allowedIds = map[viewKey];
+            if (!allowedIds) {
+                sections.forEach(sec => sec.classList.remove('hidden'));
+                return;
+            }
+
+            sections.forEach(sec => {
+                sec.classList.toggle('hidden', !allowedIds.includes(sec.id));
+            });
+
+            const firstTarget = document.getElementById(allowedIds[0]);
+            if (firstTarget) {
+                firstTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function renderBooksShowcase() {
+            const grid = document.getElementById('booksShowcaseGrid');
+            if (!grid) return;
+
+            grid.innerHTML = BOOKS_GALLERY_ITEMS.map(book => `
+                <article class="course-card bg-white rounded-3xl p-5 border border-antiqueGold/35 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="rounded-2xl overflow-hidden border border-antiqueGold/40 mb-4 bg-midnightNavy">
+                            <img src="${book.img}" alt="${book.title}" class="w-full h-56 object-cover">
+                        </div>
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-antiqueGoldDark bg-antiqueGold/15 px-3 py-1 rounded-full mb-2">
+                            ${book.category}
+                        </span>
+                        <h3 class="heading-font text-2xl font-bold text-midnightNavy mb-2">${book.title}</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">${book.desc}</p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                        <button type="button" onclick="openSyllabusModal('${book.courseId}')" class="text-xs font-bold text-navyDeep hover:text-antiqueGoldDark transition-colors">
+                            View Syllabus →
+                        </button>
+                        <button type="button" onclick="openDemoModalWithCourse('${book.courseId}')" class="px-3.5 py-2 rounded-xl bg-navyDeep hover:bg-midnightNavy text-white text-xs font-bold transition-colors">
+                            Free Demo
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
 
         function setLanguage(lang) {
             if (!translations[lang]) lang = 'en';
@@ -1039,11 +1372,11 @@
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 if (btn.getAttribute('data-lang-btn') === lang) {
-                    btn.classList.remove('text-ivoryWarm/85', 'hover:bg-emeraldDeep', 'hover:text-antiqueGold');
-                    btn.classList.add('bg-antiqueGold', 'text-midnightTeal', 'shadow-sm');
+                    btn.classList.remove('text-ivoryWarm/85', 'hover:bg-navyDeep', 'hover:text-antiqueGold');
+                    btn.classList.add('bg-antiqueGold', 'text-midnightNavy', 'shadow-sm');
                 } else {
-                    btn.classList.remove('bg-antiqueGold', 'text-midnightTeal', 'shadow-sm');
-                    btn.classList.add('text-ivoryWarm/85', 'hover:bg-emeraldDeep', 'hover:text-antiqueGold');
+                    btn.classList.remove('bg-antiqueGold', 'text-midnightNavy', 'shadow-sm');
+                    btn.classList.add('text-ivoryWarm/85', 'hover:bg-navyDeep', 'hover:text-antiqueGold');
                 }
             });
 
@@ -1070,23 +1403,21 @@
 
             data.courses.forEach((course, index) => {
                 const card = document.createElement('div');
-                card.className = 'course-card bg-white rounded-3xl p-7 border border-antiqueGold/30 shadow-sm flex flex-col justify-between relative overflow-hidden group';
+                card.className = 'course-card bg-white rounded-3xl p-6 border border-antiqueGold/30 shadow-sm flex flex-col justify-between relative overflow-hidden group';
                 card.innerHTML = `
                     <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emeraldDeep to-midnightTeal text-antiqueGold border border-antiqueGold/50 flex items-center justify-center text-2xl shadow-md group-hover:scale-105 transition-transform">
-                                <i class="fa-solid ${course.icon}"></i>
-                            </div>
-                            <span class="text-xs font-bold text-antiqueGoldDark/80 bg-antiqueGold/15 px-3 py-1 rounded-full">0${index + 1}</span>
+                        <div class="relative rounded-2xl overflow-hidden border border-antiqueGold/40 mb-5 bg-midnightNavy">
+                            <img src="${course.bookImg}" alt="${course.title} Book Cover" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                            <span class="absolute top-3 end-3 text-xs font-bold text-midnightNavy bg-antiqueGold px-3 py-1 rounded-full shadow">0${index + 1}</span>
                         </div>
-                        <h3 class="heading-font text-2xl font-bold text-midnightTeal mb-3 group-hover:text-emeraldDeep transition-colors">${course.title}</h3>
+                        <h3 class="heading-font text-2xl font-bold text-midnightNavy mb-2.5 group-hover:text-navyDeep transition-colors">${course.title}</h3>
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">${course.shortDesc}</p>
                     </div>
                     <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-2.5">
-                        <button onclick="openSyllabusModal('${course.id}')" class="flex-1 py-2.5 px-4 rounded-xl bg-ivoryWarm hover:bg-antiqueGold/20 text-midnightTeal border border-antiqueGold/40 font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-1.5">
+                        <button type="button" onclick="openSyllabusModal('${course.id}')" class="flex-1 py-2.5 px-4 rounded-xl bg-ivoryWarm hover:bg-antiqueGold/20 text-midnightNavy border border-antiqueGold/40 font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-1.5">
                             <i class="fa-solid fa-book-open text-antiqueGoldDark"></i><span>${data.btnViewSyllabus}</span>
                         </button>
-                        <button onclick="openDemoModalWithCourse('${course.id}')" class="flex-1 py-2.5 px-4 rounded-xl bg-emeraldDeep hover:bg-midnightTeal text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+                        <button type="button" onclick="openDemoModalWithCourse('${course.id}')" class="flex-1 py-2.5 px-4 rounded-xl bg-navyDeep hover:bg-midnightNavy text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-1.5 shadow-sm">
                             <i class="fa-solid fa-calendar-check text-antiqueGold"></i><span>${data.btnEnrollDemo}</span>
                         </button>
                     </div>
@@ -1094,7 +1425,7 @@
                 grid.appendChild(card);
 
                 const li = document.createElement('li');
-                li.innerHTML = `<button onclick="openSyllabusModal('${course.id}')" class="text-start hover:text-antiqueGold transition-colors">${course.title}</button>`;
+                li.innerHTML = `<button type="button" onclick="openSyllabusModal('${course.id}')" class="text-start hover:text-antiqueGold transition-colors">${course.title}</button>`;
                 footerList.appendChild(li);
             });
         }
@@ -1120,9 +1451,9 @@
                 const faqItem = document.createElement('div');
                 faqItem.className = 'bg-white rounded-2xl border border-antiqueGold/30 overflow-hidden shadow-sm';
                 faqItem.innerHTML = `
-                    <button onclick="toggleFaq(${idx})" class="w-full p-5 sm:p-6 text-start flex items-center justify-between gap-4 hover:bg-ivoryWarm/60 transition-colors">
-                        <span class="font-bold text-midnightTeal text-base sm:text-lg">${item.q}</span>
-                        <span id="faqIcon-${idx}" class="w-8 h-8 shrink-0 rounded-full bg-emeraldDeep/10 text-emeraldDeep flex items-center justify-center transition-transform duration-300">
+                    <button type="button" onclick="toggleFaq(${idx})" class="w-full p-5 sm:p-6 text-start flex items-center justify-between gap-4 hover:bg-ivoryWarm/60 transition-colors">
+                        <span class="font-bold text-midnightNavy text-base sm:text-lg">${item.q}</span>
+                        <span id="faqIcon-${idx}" class="w-8 h-8 shrink-0 rounded-full bg-navyDeep/10 text-navyDeep flex items-center justify-center transition-transform duration-300">
                             <i class="fa-solid fa-chevron-down text-xs"></i>
                         </span>
                     </button>
@@ -1138,7 +1469,7 @@
             const isHidden = answer.classList.contains('hidden');
             answer.classList.toggle('hidden', !isHidden);
             icon.classList.toggle('rotate-180', isHidden);
-            icon.classList.toggle('bg-emeraldDeep', isHidden);
+            icon.classList.toggle('bg-navyDeep', isHidden);
             icon.classList.toggle('text-antiqueGold', isHidden);
         }
 
@@ -1147,12 +1478,15 @@
             const course = data.courses.find(c => c.id === courseId) || data.courses[0];
             document.getElementById('modalCourseTitle').textContent = course.title;
             document.getElementById('modalCourseDesc').textContent = course.shortDesc;
+            const bookImgEl = document.getElementById('modalCourseBookImg');
+            if (bookImgEl && course.bookImg) bookImgEl.src = course.bookImg;
+
             const modulesList = document.getElementById('modalCourseModules');
             modulesList.innerHTML = '';
             course.modules.forEach(mod => {
                 const li = document.createElement('li');
                 li.className = 'flex items-start gap-2.5';
-                li.innerHTML = `<i class="fa-solid fa-circle-check text-emeraldDeep mt-1 shrink-0"></i><span>${mod}</span>`;
+                li.innerHTML = `<i class="fa-solid fa-circle-check text-navyDeep mt-1 shrink-0"></i><span>${mod}</span>`;
                 modulesList.appendChild(li);
             });
             document.getElementById('modalEnrollBtn').onclick = () => { closeSyllabusModal(); openDemoModalWithCourse(course.id); };
@@ -1218,29 +1552,31 @@
         });
     </script>
 
-    <!-- SUPABASE ADMIN DASHBOARD -->
+    <!-- ===================================================================== -->
+    <!-- SUPABASE ADMIN DASHBOARD & DATABASE SYNC                              -->
+    <!-- ===================================================================== -->
     <style>
-        #asa-admin-link{display:inline-flex;align-items:center;gap:.4rem;font-size:12px;color:#D4AF37;text-decoration:none;opacity:.85;padding:4px 10px;border:1px solid rgba(212,175,55,.3);border-radius:8px}
-        #asa-admin-link:hover{opacity:1;background:rgba(212,175,55,.15)}
-        #asa-admin-shell{position:fixed;inset:0;z-index:10000;background:rgba(2,20,16,.82);backdrop-filter:blur(8px);display:none;overflow:auto;padding:18px}
+        #asa-admin-link{display:inline-flex;align-items:center;gap:.4rem;font-size:12px;color:#C89D3C;text-decoration:none;opacity:.9;padding:4px 10px;border:1px solid rgba(200,157,60,.35);border-radius:8px}
+        #asa-admin-link:hover{opacity:1;background:rgba(200,157,60,.15)}
+        #asa-admin-shell{position:fixed;inset:0;z-index:10000;background:rgba(4,12,24,.84);backdrop-filter:blur(8px);display:none;overflow:auto;padding:18px}
         #asa-admin-shell.asa-open{display:block}
-        .asa-panel{max-width:1140px;margin:20px auto;background:#fffdf8;border:2px solid #D4AF37;border-radius:22px;box-shadow:0 25px 80px #0006;overflow:hidden;color:#173b32}
-        .asa-top{background:linear-gradient(135deg,#022C22,#064E3B);color:white;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-        .asa-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid #eadfc7;background:#faf8f3}
-        .asa-tabs button,.asa-btn{border:1px solid #d4af37;border-radius:10px;padding:9px 14px;background:#fff;color:#064E3B;font-weight:700;cursor:pointer;font-size:13px;transition:all .2s}
-        .asa-tabs button.active,.asa-btn.primary{background:#064E3B;color:#fff}
+        .asa-panel{max-width:1140px;margin:20px auto;background:#fffdf8;border:2px solid #C89D3C;border-radius:22px;box-shadow:0 25px 80px #0006;overflow:hidden;color:#0B1F3A}
+        .asa-top{background:linear-gradient(135deg,#061326,#0B1F3A);color:white;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+        .asa-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid #eadfc7;background:#FAF7F0}
+        .asa-tabs button,.asa-btn{border:1px solid #C89D3C;border-radius:10px;padding:9px 14px;background:#fff;color:#0B1F3A;font-weight:700;cursor:pointer;font-size:13px;transition:all .2s}
+        .asa-tabs button.active,.asa-btn.primary{background:#0B1F3A;color:#fff}
         .asa-content{padding:22px}
         .asa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
         .asa-field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px;font-size:13px;font-weight:700}
-        .asa-field input,.asa-field textarea,.asa-field select{width:100%;border:1px solid #d8d4c8;border-radius:10px;padding:10px 12px;background:white;color:#173b32;font-weight:400}
+        .asa-field input,.asa-field textarea,.asa-field select{width:100%;border:1px solid #d8d4c8;border-radius:10px;padding:10px 12px;background:white;color:#0B1F3A;font-weight:400}
         .asa-field textarea{min-height:85px;resize:vertical}
         .asa-list{display:grid;gap:10px;margin-top:18px}
         .asa-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border:1px solid #e8dfcf;border-radius:14px;background:white;flex-wrap:wrap}
         .asa-muted{color:#64748b;font-size:13px}
-        .asa-status{padding:11px 14px;border-radius:10px;background:#eff6f2;color:#14532d;margin:10px 0;font-size:13px;font-weight:600}
+        .asa-status{padding:11px 14px;border-radius:10px;background:#eff6ff;color:#0B1F3A;margin:10px 0;font-size:13px;font-weight:600}
         .asa-danger{border-color:#efb3b3;color:#991b1b}
         .asa-hidden{display:none!important}
-        .asa-upload-box{border:2px dashed #D4AF37;background:#FAF8F3;border-radius:14px;padding:14px;margin-top:10px}
+        .asa-upload-box{border:2px dashed #C89D3C;background:#FAF7F0;border-radius:14px;padding:14px;margin-top:10px}
     </style>
 
     <div id="asa-admin-shell" aria-hidden="true">
@@ -1248,7 +1584,7 @@
             <div class="asa-top">
                 <div>
                     <div style="font-family:Georgia,serif;font-size:21px;font-weight:bold">Al Samad Academy — Admin Control Panel</div>
-                    <div style="font-size:12px;opacity:.85">Manage Teachers, Photos, Videos, Courses, Social Media & Class Links</div>
+                    <div style="font-size:12px;opacity:.85">Manage Teachers, Photos, Videos, Courses, Social Media &amp; Class Links</div>
                 </div>
                 <button class="asa-btn" id="asa-close" type="button">Close ✕</button>
             </div>
@@ -1266,12 +1602,12 @@
 
             <section id="asa-dashboard-view" class="asa-hidden">
                 <div class="asa-tabs" id="asa-tabs">
-                    <button data-tab="team" class="active">Teachers & Photos</button>
-                    <button data-tab="videos">Upload Videos / YouTube</button>
-                    <button data-tab="links">Social Media & Class Apps</button>
-                    <button data-tab="courses">Courses</button>
-                    <button data-tab="content">Website Content</button>
-                    <button data-tab="requests">Enquiries</button>
+                    <button type="button" data-tab="team" class="active">Teachers &amp; Photos</button>
+                    <button type="button" data-tab="videos">Upload Videos / YouTube</button>
+                    <button type="button" data-tab="links">Social Media &amp; Class Apps</button>
+                    <button type="button" data-tab="courses">Courses</button>
+                    <button type="button" data-tab="content">Website Content</button>
+                    <button type="button" data-tab="requests">Enquiries</button>
                 </div>
                 <div class="asa-content">
                     <div id="asa-admin-status" class="asa-status">Connected to Supabase. Any photo, video, or link added here appears live on your website.</div>
@@ -1289,15 +1625,14 @@
         const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_UfsxUA_PAUvlLnW_xTXkFw_nVvLJzrL';
         let sb = null, currentTab = 'team', sessionUser = null;
         const $ = id => document.getElementById(id);
-        const shell = $('asa-admin-shell');
         const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
         function status(msg, error = false) {
             const el = $('asa-admin-status');
             if (el) {
                 el.textContent = msg;
-                el.style.background = error ? '#fff1f2' : '#eff6f2';
-                el.style.color = error ? '#9f1239' : '#14532d';
+                el.style.background = error ? '#fff1f2' : '#eff6ff';
+                el.style.color = error ? '#9f1239' : '#0B1F3A';
             }
         }
 
@@ -1321,7 +1656,7 @@
                     courses.forEach(c => {
                         const card = document.createElement('article');
                         card.className = 'course-card bg-white rounded-3xl p-7 border border-antiqueGold/30 shadow-sm flex flex-col justify-between relative overflow-hidden group';
-                        card.innerHTML = `${c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.title)}" loading="lazy" class="w-full h-44 object-cover rounded-2xl mb-4 border border-antiqueGold/20">` : ''}<div><h3 class="heading-font text-2xl font-bold text-midnightTeal mb-3">${esc(c.title)}</h3><p class="text-slate-600 text-sm leading-relaxed">${esc(c.description || 'Explore this Quran learning programme.')}</p></div>`;
+                        card.innerHTML = `${c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.title)}" loading="lazy" class="w-full h-44 object-cover rounded-2xl mb-4 border border-antiqueGold/20">` : ''}<div><h3 class="heading-font text-2xl font-bold text-midnightNavy mb-3">${esc(c.title)}</h3><p class="text-slate-600 text-sm leading-relaxed">${esc(c.description || 'Explore this Quran learning programme.')}</p></div>`;
                         courseGrid.appendChild(card);
                     });
                 }
@@ -1333,8 +1668,8 @@
                         const card = document.createElement('div');
                         card.className = 'bg-white rounded-3xl p-6 text-center border border-antiqueGold/40 shadow-sm hover:shadow-md transition-all';
                         card.innerHTML = `
-                            ${t.image_url ? `<img src="${esc(t.image_url)}" alt="${esc(t.name)}" loading="lazy" class="w-28 h-28 rounded-full object-cover mx-auto mb-4 border-2 border-antiqueGold shadow">` : `<div class="w-24 h-24 rounded-full bg-emeraldDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold"><i class="fa-solid fa-user-graduate"></i></div>`}
-                            <h3 class="font-bold text-lg text-midnightTeal">${esc(t.name)}</h3>
+                            ${t.image_url ? `<img src="${esc(t.image_url)}" alt="${esc(t.name)}" loading="lazy" class="w-28 h-28 rounded-full object-cover mx-auto mb-4 border-2 border-antiqueGold shadow">` : `<div class="w-24 h-24 rounded-full bg-navyDeep text-antiqueGold flex items-center justify-center text-3xl mx-auto mb-4 border-2 border-antiqueGold"><i class="fa-solid fa-user-graduate"></i></div>`}
+                            <h3 class="font-bold text-lg text-midnightNavy">${esc(t.name)}</h3>
                             <p class="text-xs font-semibold text-antiqueGoldDark uppercase tracking-wider mt-1">${esc(t.designation || 'Certified Quran Teacher')}</p>
                         `;
                         teamGrid.appendChild(card);
@@ -1372,15 +1707,15 @@
                             const vCard = document.createElement('div');
                             vCard.className = 'bg-white rounded-3xl overflow-hidden border border-antiqueGold/40 shadow-md';
                             if (ytEmbed) {
-                                vCard.innerHTML = `<div class="aspect-video w-full"><iframe src="${esc(ytEmbed)}" title="${esc(l.title)}" class="w-full h-full" allowfullscreen loading="lazy"></iframe></div><div class="p-4"><h4 class="font-bold text-midnightTeal">${esc(l.title)}</h4></div>`;
+                                vCard.innerHTML = `<div class="aspect-video w-full"><iframe src="${esc(ytEmbed)}" title="${esc(l.title)}" class="w-full h-full" allowfullscreen loading="lazy"></iframe></div><div class="p-4"><h4 class="font-bold text-midnightNavy">${esc(l.title)}</h4></div>`;
                             } else {
-                                vCard.innerHTML = `<video src="${esc(url)}" controls preload="metadata" class="w-full aspect-video bg-black"></video><div class="p-4"><h4 class="font-bold text-midnightTeal">${esc(l.title)}</h4></div>`;
+                                vCard.innerHTML = `<video src="${esc(url)}" controls preload="metadata" class="w-full aspect-video bg-black"></video><div class="p-4"><h4 class="font-bold text-midnightNavy">${esc(l.title)}</h4></div>`;
                             }
                             videoGrid.appendChild(vCard);
                         } else if (classContainer) {
                             const a = document.createElement('a');
                             a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-                            a.className = 'inline-flex items-center gap-2 rounded-xl bg-antiqueGold text-midnightTeal px-5 py-3 font-bold text-sm shadow hover:bg-amber-400 transition-colors';
+                            a.className = 'inline-flex items-center gap-2 rounded-xl bg-antiqueGold text-midnightNavy px-5 py-3 font-bold text-sm shadow hover:bg-amber-300 transition-colors';
                             a.innerHTML = `<i class="fa-solid fa-video"></i><span>${esc(l.platform)}: ${esc(l.title)}</span>`;
                             classContainer.appendChild(a);
                         }
@@ -1392,6 +1727,7 @@
         }
 
         function openAdmin() {
+            const shell = $('asa-admin-shell');
             shell.classList.add('asa-open');
             shell.setAttribute('aria-hidden', 'false');
             if (!sb) {
@@ -1405,16 +1741,20 @@
             sb.auth.getSession().then(({ data }) => { if (data.session) verifyAdmin(); });
         }
 
-        function closeAdmin() { shell.classList.remove('asa-open'); shell.setAttribute('aria-hidden', 'true'); }
+        function closeAdmin() {
+            const shell = $('asa-admin-shell');
+            shell.classList.remove('asa-open');
+            shell.setAttribute('aria-hidden', 'true');
+        }
         $('asa-close').addEventListener('click', closeAdmin);
         document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAdmin(); });
 
         document.addEventListener('DOMContentLoaded', () => {
             const footer = document.querySelector('footer');
-            if (footer) {
+            if (footer && !document.getElementById('asa-admin-link')) {
                 const wrap = document.createElement('div');
                 wrap.style.cssText = 'text-align:center;padding:12px';
-                wrap.innerHTML = '<a href="#admin" id="asa-admin-link"><i class="fa-solid fa-lock"></i> Admin Dashboard (Upload Photos & Videos)</a>';
+                wrap.innerHTML = '<a href="#admin" id="asa-admin-link"><i class="fa-solid fa-lock"></i> Admin Dashboard (Upload Photos &amp; Videos)</a>';
                 footer.appendChild(wrap);
             }
             loadPublicManagedData();
@@ -1465,6 +1805,7 @@
             const top = document.querySelector('.asa-top');
             if (top && !top.querySelector('#asa-logout')) {
                 const b = document.createElement('button');
+                b.type = 'button';
                 b.id = 'asa-logout'; b.className = 'asa-btn'; b.textContent = 'Log Out';
                 b.onclick = async () => {
                     await sb.auth.signOut(); sessionUser = null;
@@ -1505,7 +1846,7 @@
                             <div class="asa-muted">${esc(x.description || x.designation || x.platform || x.section || x.meeting_url || '')}</div>
                         </div>
                     </div>
-                    <button class="asa-btn asa-danger" data-delete="${esc(table)}" data-id="${esc(x.id ?? x.section)}">Delete</button>
+                    <button type="button" class="asa-btn asa-danger" data-delete="${esc(table)}" data-id="${esc(x.id ?? x.section)}">Delete</button>
                 </div>`).join('') : '<p class="asa-muted">No records added yet.</p>'}</div>`;
         }
 
@@ -1529,7 +1870,7 @@
                 if (tab === 'team') {
                     const a = await rows('team_members');
                     body.innerHTML = `
-                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Add Teacher & Upload Photo</h3>
+                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Add Teacher &amp; Upload Photo</h3>
                         <div class="asa-upload-box">
                             <label class="asa-field" style="margin:0">Step 1: Select Teacher Picture (JPG/PNG)
                                 <input id="asa-team-file" type="file" accept="image/*">
@@ -1539,7 +1880,7 @@
                             ${formField('Teacher Full Name', 'name', 'text', 'e.g. Qari Muhammad Ali', true)}
                             ${formField('Designation / Specialty', 'designation', 'text', 'e.g. Tajweed & Hifz Teacher', true)}
                             ${formField('Uploaded Picture URL (Auto-filled)', 'image_url', 'url', 'Auto-filled after selecting photo')}
-                            <div style="align-self:end"><button class="asa-btn primary" style="width:100%">Save Teacher</button></div>
+                            <div style="align-self:end"><button type="submit" class="asa-btn primary" style="width:100%">Save Teacher</button></div>
                         </form>
                         ${itemList(a, 'team_members', x => x.name)}`;
                 }
@@ -1558,7 +1899,7 @@
                             <input type="hidden" name="platform" value="Academy Video">
                             ${formField('Video Title', 'title', 'text', 'e.g. Surah Al-Fatiha Tajweed Lesson', true)}
                             ${formField('Video URL (Auto-filled on upload or paste YouTube link)', 'meeting_url', 'url', 'https://...', true)}
-                            <div style="align-self:end"><button class="asa-btn primary" style="width:100%">Publish Video</button></div>
+                            <div style="align-self:end"><button type="submit" class="asa-btn primary" style="width:100%">Publish Video</button></div>
                         </form>
                         ${itemList(vids, 'class_links', x => x.title)}`;
                 }
@@ -1566,7 +1907,7 @@
                 if (tab === 'links') {
                     const a = await rows('class_links');
                     body.innerHTML = `
-                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Connect Social Media & Class Apps (Zoom / Teams / Meet)</h3>
+                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Connect Social Media &amp; Class Apps (Zoom / Teams / Meet)</h3>
                         <form id="asa-add-link" class="asa-grid">
                             <label class="asa-field">Platform
                                 <select name="platform">
@@ -1580,7 +1921,7 @@
                             </label>
                             ${formField('Button Label / Title', 'title', 'text', 'e.g. Official YouTube Channel', true)}
                             ${formField('Full Link (URL)', 'meeting_url', 'url', 'https://...', true)}
-                            <div style="align-self:end"><button class="asa-btn primary" style="width:100%">Save Link</button></div>
+                            <div style="align-self:end"><button type="submit" class="asa-btn primary" style="width:100%">Save Link</button></div>
                         </form>
                         ${itemList(a, 'class_links', x => `${x.platform}: ${x.title}`)}`;
                 }
@@ -1588,7 +1929,7 @@
                 if (tab === 'courses') {
                     const a = await rows('courses');
                     body.innerHTML = `
-                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Manage Courses & Course Pictures</h3>
+                        <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">Manage Courses &amp; Course Pictures</h3>
                         <div class="asa-upload-box">
                             <label class="asa-field" style="margin:0">Upload Course Picture (Optional)
                                 <input id="asa-course-file" type="file" accept="image/*">
@@ -1599,14 +1940,14 @@
                             <label class="asa-field">Description<textarea name="description"></textarea></label>
                             ${formField('Image URL', 'image_url', 'url', 'Auto-filled after upload')}
                             <label class="asa-field">Status<select name="active"><option value="true">Visible on website</option><option value="false">Hidden</option></select></label>
-                            <div style="align-self:end"><button class="asa-btn primary" style="width:100%">Add Course</button></div>
+                            <div style="align-self:end"><button type="submit" class="asa-btn primary" style="width:100%">Add Course</button></div>
                         </form>
                         ${itemList(a, 'courses', x => x.title)}`;
                 }
 
                 if (tab === 'content') {
                     const a = await rows('site_content', 'section');
-                    body.innerHTML = `<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Manage Website Content</h3><form id="asa-add-content" class="asa-grid">${formField('Section key', 'section', 'text', 'e.g. homepage', true)}<label class="asa-field">Content JSON<textarea name="content" required placeholder='{"heading":"Welcome","text":"..."}'></textarea></label><div style="align-self:end"><button class="asa-btn primary">Save Content</button></div></form>${itemList(a, 'site_content', x => x.section)}`;
+                    body.innerHTML = `<h3 style="font-size:20px;font-weight:800;margin-bottom:14px">Manage Website Content</h3><form id="asa-add-content" class="asa-grid">${formField('Section key', 'section', 'text', 'e.g. homepage', true)}<label class="asa-field">Content JSON<textarea name="content" required placeholder='{"heading":"Welcome","text":"..."}'></textarea></label><div style="align-self:end"><button type="submit" class="asa-btn primary">Save Content</button></div></form>${itemList(a, 'site_content', x => x.section)}`;
                 }
 
                 if (tab === 'requests') {
@@ -1616,7 +1957,6 @@
 
                 bindForm(tab);
                 body.querySelectorAll('[data-delete]').forEach(b => b.addEventListener('click', async () => {
-                    if (!confirm('Delete this record?')) return;
                     const table = b.dataset.delete, id = b.dataset.id;
                     const key = table === 'site_content' ? 'section' : 'id';
                     const { error } = await sb.from(table).delete().eq(key, key === 'id' ? Number(id) : id);
